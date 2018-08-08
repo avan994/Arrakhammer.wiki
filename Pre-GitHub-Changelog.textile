@@ -145,7 +145,7 @@ Patch 27
 -Borrowed the builds for ZvZ from Liquipedia and turned them into a bot-readable form; optimized them a bit.
 -Considering using cowardlyThreat to classify turning goliaths and decide when to chase them... but maybe it'll be enough to just use the ProjectedPosition as the targeting position instead. This ought to make the mutalisks turn earlier against a running target.
 -Raised the mutalisk HP for potshotting workers during a regroup to max-10, or 110, from 80.
--Modified the mutalisk priorities -- if the swarm has 11+ mutalisks, will now maintain turret/bunker priority at 13, assuming they can kill them through repair.
+-Modified the mutalisk priorities - if the swarm has 11+ mutalisks, will now maintain turret/bunker priority at 13, assuming they can kill them through repair.
 -Decreased the combat sim radius for mutas from the normal config value to 12*32. 
 -Changed the combat sim minimum time before retreat to 150/0 for mainattack when the melee manager has detected fighting, and 100 for everything else (i.e. flying).
 
@@ -205,7 +205,7 @@ Patch 20
 Added a change which makes combat sim account for enemy air units when the army possesses units that can shoot air. 
 Added infested terrans. Factored in their splash damage, range, and surrounding units' size types.
 Allowed it to produce zerglings again if a large mineral bank has been accumulated. In some cases we may want to produce them to harass, anyway.
-Fixed a bug that was probably causing it to not select the correct hatchery to turn into a lair. Should work now -- only main base lairs. 
+Fixed a bug that was probably causing it to not select the correct hatchery to turn into a lair. Should work now - only main base lairs. 
 Took out the accelerating check in SuperSmartMove. Might work better.
 Added a few safety checks trying to figure out crashes.
 Modded the strategy boss to prefer hydralisks for Protoss again.
@@ -217,7 +217,7 @@ Forcing the bot to get as many drones as mineral/gas when it has 3 more bases no
 
 Patch 19
 Flying ranged units now ignore buildings too far away from the order location. 
-Stimmed marines now count for double the marines with half HP --- is this accurate?
+Stimmed marines now count for double the marines with half HP - is this accurate?
 SmartMove, AttackMove, and Attack now spam the command when the unit is trying to move but braking. 
 Queens now see non-threat buildings with priority of -3, this should make this ignore them as the minimum priority is -2.
 Early game bunkers are now assumed to have a number of marines scaling with the time elapsed since 3.5*60, divided by the time it takes to train a marine. 
@@ -237,7 +237,7 @@ Zerglings no longer retreat if the (melee) squad is large [~30+].
 Patch 17
 Raised the number of defenders per unit to 4 in CombatCommander
 Units will now scout out the bases for the first 8 minutes of elapsedTime if the enemy base has not been found
-Added in a target check for regrouping -- skips the flank clipping if the lurker is in the process of burrowing as well. This has not been tested yet! Could crash.  
+Added in a target check for regrouping - skips the flank clipping if the lurker is in the process of burrowing as well. This has not been tested yet! Could crash.  
 Modified the macro code, more mid-game power
 Ling/lurker/guardian preferences computed in denOverSpire and used for tech/unit composition... may be a bit buggy, seems to strongly prefer lurkers. 
 Added in some safeguards for possible crashes in the overlord/zergling managers
