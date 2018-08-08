@@ -40,7 +40,7 @@ Patch 40
 -Added in aggressive lurker burrowing. Burrowed lurkers supporting moving lurkers will remain burrowed, and supported lurkers will burrow more aggressively close to the enemy. 
 -Now simulating firebats as vultures. Zerglings ought to be less happy about fighting those, right? 
 -CanEscape now includes siege tanks within 6 range for units.
--Adjusted overlord and survey code -- overlords should now be more cautious.
+-Adjusted overlord and survey code. Overlords should now be more cautious.
 -Now sends a surveylord in every matchup, but in some matchups it will retreat the overlord back home upon finding the enemy base. 
 
 Patch 39
