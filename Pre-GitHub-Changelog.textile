@@ -35,7 +35,7 @@ Fixed some other bugs.
 Fixed a bug where a dead builder unit that has not yet issued a build command, will get a building stuck in the queue. Also fixed it for extractors -- extractor trick should now be possible. The fix was to check if an extractor was built on the location -- that way we don't mistake its morphing for death [as the drone itself "dies" upon morphing into an extractor].
 
 Patch 40 
--Workers will now pretend building was attempted if they see enemy buildings in a region -- makes them take other bases when they arrive. 
+-Workers will now pretend building was attempted if they see enemy buildings in a region. Makes them take other bases when they arrive. 
 -Added in BBS/Zergling/Cannon attack per base defense code. It requires a minimum of 3 workers be on minerals and has an acquire range of 2,000. May need some testing.
 -Added in aggressive lurker burrowing. Burrowed lurkers supporting moving lurkers will remain burrowed, and supported lurkers will burrow more aggressively close to the enemy. 
 -Now simulating firebats as vultures. Zerglings ought to be less happy about fighting those, right? 
@@ -101,8 +101,8 @@ Patch 31
 -Added in an oscillating cross-shaped animation for the attack at max, changed the colors of sunken display/lurker line splash display.
 -Set the default values for preferences in the initialization of StrategyBossZerg for specifically zerg, so as to not prefer guardians at all. 
 -Factors in the unit's current velocity into storm dodging. Presumably this is also their facing direction.
--Now, we assign idle workers to mineral fields over the depot limit now, but when a new hatchery is built (onUnitComplete in WorkerManager), we try to rebalance workers according to how saturated the bases are. To make this work, we have to make assigned mineral workers check if their target is an empty mineral -- if it's not, reassign the worker. 
--Hatchery cancel bug was still present -- just in case, in Combat Commander code, we now infer a dead base if the units are on site and see no depot nearby whatsoever. 
+-Now, we assign idle workers to mineral fields over the depot limit now, but when a new hatchery is built (onUnitComplete in WorkerManager), we try to rebalance workers according to how saturated the bases are. To make this work, we have to make assigned mineral workers check if their target is an empty mineral - if it's not, reassign the worker. 
+-Hatchery cancel bug was still present - just in case, in Combat Commander code, we now infer a dead base if the units are on site and see no depot nearby whatsoever. 
 -Attack at max now is also triggered at 7+ bases with 125/200 [i.e. 250 in code] supply and more than 40 mineral workers. Added in a red square for style/debugging.
 -Adjusted the 9HatchLing build. 
 
