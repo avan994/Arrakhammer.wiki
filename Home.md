@@ -16,7 +16,7 @@ Since Steamhammer 1.2.2., new bot features include, but are not limited to:
 * Optimized lurker splash
 * Zergling surrounds
 
-See the old changelog and To-Do list for more details.
+See the old changelog and To-Do list for in-depth details.
 
 
 
