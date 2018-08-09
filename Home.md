@@ -7,23 +7,14 @@ Bot Description: Zerg macro game-oriented bot based on Steamhammer 1.2.2.
 
 Since Steamhammer 1.2.2., new bot features include, but are not limited to:
 
-Queens and infested terrans
-
-In progress: Zerg simcity.
-
-Zergling runbies
-
-Scarab/storm dodging
-
-Kiting based on potential fields
-
-Guardian & Devourer & Defiler micro
-
-Sunken targeting
-
-Lurker splash optimized
-
-Zergling surrounds
+* Queens and infested terrans
+* Zergling runbies
+* Scarab/storm dodging
+* Kiting based on potential fields
+* Guardian & Devourer & Defiler micro
+* Sunken targeting
+* Optimized lurker splash
+* Zergling surrounds
 
 See the old changelog and To-Do list for more details.
 
