@@ -7,8 +7,9 @@ Bot Description: Zerg macro game-oriented bot based on Steamhammer 1.2.2.
 
 Since Steamhammer 1.2.2., new bot features include, but are not limited to:
 
+Queens and infested terrans
+
 In progress: Zerg simcity.
-Builds infested
 
 Zergling runbies
 
