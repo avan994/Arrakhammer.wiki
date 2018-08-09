@@ -1,3 +1,5 @@
+Estimated Time Period: March 2016-September 2017
+
 Patch 45 (technically 4X-XX)
 Made a large number of undocumented small changes and tweaks over a long period of time
 Simcity proof-of-concept bruteforce code was written. Not fully implemented.
