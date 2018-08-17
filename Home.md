@@ -3,7 +3,12 @@ Welcome to the Arrakhammer wiki!
 News Update 8/8/2018: This Wiki currently includes an old pre-Github changelog and an old "to-do" list, from before I took a break from the project in late 2017. Development will resume eventually when I find the time to finish setting up programs and confirm the bot still works. 
 
 
-Bot Description: Zerg macro game-oriented bot based on Steamhammer 1.2.2. Refer to Steamhammer or UAB documentation for setup: https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions
+Bot Description: Zerg macro game-oriented bot based on Steamhammer 1.2.2. 
+
+Refer to Steamhammer or UAB documentation for setup: 
+
+http://satirist.org/ai/starcraft/steamhammer/ \n
+https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions \n
 
 Since Steamhammer 1.2.2., new bot features include, but are not limited to:
 
