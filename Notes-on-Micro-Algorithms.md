@@ -1,4 +1,4 @@
-Here I write notes about micro algorithms which are of interest to me, but which may or may not yet have been implemented
+Here I write notes about micro algorithms which are of interest to me, but which may or may not yet have been implemented.
 
 **Surrounds**
 
