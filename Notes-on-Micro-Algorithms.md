@@ -51,5 +51,7 @@ We then consider drawbacks. This approach "kites too much," but does not "kite t
 We start then with a "pessimist" approach, and then apply tactical analysis. Required tactical analysis would, in theory, include the following considerations:
 
 a. Determine the presence of front-line support. So long as we have front-line, kiting away is unnecessary. 
+
 b. Consider the level of mobility. If we have no room to kite, don't focus on kiting. If, instead, group mobility would be greatly enhanced by moving a single unit in another direction, then the unit's movement in said direction would be preferred (for example, if the unit is blocking a chokepoint with allies behind). 
+
 c. Consider the impact on formation. If kiting would negatively impact formation, typically kiting should still be done, but with a minor tendency to maintain formation added, such as a small "force" towards the right direction (for example, a basic tendency to run towards allies for help). 
