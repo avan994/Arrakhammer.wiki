@@ -8,8 +8,8 @@ Thoughts
 * [Unit Control](https://github.com/avan994/Arrakhammer/wiki/Unit-Control)
 
 Archive
-* [Old Changelog](https://github.com/avan994/Arrakhammer/wiki/Pre-GitHub-Changelog)
-* [Old To-Do List](https://github.com/avan994/Arrakhammer/wiki/To-Do-List)
+* [Changelog](https://github.com/avan994/Arrakhammer/wiki/Pre-GitHub-Changelog) (2016-2017)
+* [To-Do List](https://github.com/avan994/Arrakhammer/wiki/To-Do-List) (2016-2017)
 
 ---
 
