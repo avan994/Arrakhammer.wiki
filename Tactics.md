@@ -30,8 +30,6 @@ The concept of flanking is necessary to efficient zerg play, and simple to a hum
 
 8. Time the pincer attack correctly on both sides
 
-Notes: It would be interesting if machine learning could solve this problem. 
-
 **Opponent Modeling**
 
 As of 2018, current bots use opponent modeling to decide opening build orders. This has largely been a successful venture, for solid openings. Opponent modeling has also been used to try to predict builds, but many such predictions are not sufficiently accurate, or if they are accurate, then they cover insufficient cases. When something is unexpected, reaction tends to be suboptimal.
