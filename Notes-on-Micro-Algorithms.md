@@ -25,6 +25,7 @@ The simple-yet-effective concept I implemented for scarab dodging is to predict 
 **When to Kite**
 
 1. "Targeted" Approach
+
 We consider the case of a single target. The following are clear cases:
 
 1. If the enemy has exceeding higher range, do not kite (much).
@@ -40,6 +41,7 @@ We consider drawbacks. Against many enemies, this approach may both kite too muc
 We consider possible measures: 
 
 2. A "Pessimist" Approach
+
 If ANY single enemy worth kiting is approaching, kite. Otherwise, stand or chase based on a singular target. 
 
 We then consider drawbacks. This approach "kites too much," but does not "kite too little." Following this rule, one may kite into disadvantageous terrain or bad formation. Additionally, if we have front-line support, backing off would disadvantage the front-line. Hence, this rule does not sufficiently consider terrain and allied context. 
