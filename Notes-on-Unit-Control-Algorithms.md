@@ -1,4 +1,6 @@
-Here I write notes about micro algorithms, that I have designed, or thought about, which may or may not yet have been implemented. 
+Here I write my thoughts about unit control problems. Some are implemented already - most are likely not. 
+
+---
 
 **Flanking**
 
