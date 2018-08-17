@@ -1,6 +1,6 @@
 Welcome to the Arrakhammer wiki! 
 
-Table of Contents:
+- Table of Contents:
 
 Thoughts & Plans
 * [Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
