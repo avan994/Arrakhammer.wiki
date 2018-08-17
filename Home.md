@@ -15,7 +15,7 @@ Zerg macro-oriented bot based on Steamhammer 1.2.2. Since Steamhammer 1.2.2., no
 * Optimized lurker splash
 * Zergling surrounds
 
-See the old changelog and To-Do list for in-depth details.
+See the old changelog for in-depth details about pre-Github changes. See the To-Do list page for upcoming plans.
 
 ---
 
