@@ -1,11 +1,9 @@
 Welcome to the Arrakhammer wiki! 
 
-- Table of Contents:
-
 Thoughts & Plans
-  * [Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
-  * [Macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
-  * [Unit Control](https://github.com/avan994/Arrakhammer/wiki/Unit-Control)
+* [Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
+* [Macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
+* [Unit Control](https://github.com/avan994/Arrakhammer/wiki/Unit-Control)
 
 Archive
 * [Changelog](https://github.com/avan994/Arrakhammer/wiki/Pre-GitHub-Changelog) (2016-'17)
