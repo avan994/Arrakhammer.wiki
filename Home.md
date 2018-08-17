@@ -6,9 +6,8 @@ News Update 8/8/2018: This Wiki currently includes an old pre-Github changelog a
 Bot Description: Zerg macro game-oriented bot based on Steamhammer 1.2.2. 
 
 Refer to Steamhammer or UAB documentation for setup: 
-
-http://satirist.org/ai/starcraft/steamhammer/ \n
-https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions \n
+http://satirist.org/ai/starcraft/steamhammer/ 
+https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions 
 
 Since Steamhammer 1.2.2., new bot features include, but are not limited to:
 
