@@ -16,7 +16,7 @@ Machine learning may prove to be useful here, either for determining constraints
 
 **Queue Mining**
 
-Low saturation has, in practice, been found as good for my zerg bot, but mineral locking has also had minimal benefits at low saturation. I noticed it was not yet investigated whether  
+Low saturation has, in practice, been found as good for my zerg bot, but mineral locking has also had minimal benefits at low saturation. I noticed it was not yet investigated whether queue mining is effective at low saturation. I hypothesize that one could reach near-optimal saturation with as few as 3 workers per 2 mineral patches with queue mining. 
 
 **Reducing Worker Transfers**
 
