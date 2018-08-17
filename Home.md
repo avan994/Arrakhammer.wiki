@@ -21,7 +21,7 @@ Since Steamhammer 1.2.2., new bot features include, but are not limited to:
 
 See the old changelog and To-Do list for in-depth details.
 
----
+--
 
 News Log:
 
