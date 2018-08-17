@@ -2,7 +2,11 @@ Here I write notes about micro algorithms, that I have designed, which may or ma
 
 **Maintaining Formation**
 
-Given that units are in proper formation, and given a singular point as a target location, assume the path to target location is such that all units may travel along, in a straight line, without impediment. Then, a formation can be maintained by selecting a central unit, which will go to the singular point exactly, and having all other units approach the point plus their personal offset relative to central unit. So long as the paths remain exactly parallel, and the units are of exactly equal speed, the formation is maintained. 
+Given that units are in proper formation, and given a singular point as a target location, assume the path to target location is such that all units may travel along, in a straight line, without impediment. Then, a formation can be maintained by selecting a central unit, which will go to the singular point exactly, and having all other units approach the point plus their personal offset relative to central unit. So long as the paths remain exactly parallel, and the units are of exactly equal speed, the formation is maintained. If the units are not of exactly equal speed, one may choose to have some slow down. So long as units do not collide much with one another, formation will be maintained. 
+
+When terrain proves an issue, maintenance of formation should be irrelevant. The formation can be reformed when terrain is no longer an issue.
+
+Note that due to unusual pathfinding problems with Brood War, it may be necessary to add flocking algorithms to reduce collisions. 
 
 **Encouraging Formation**
 
