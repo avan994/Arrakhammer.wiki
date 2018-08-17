@@ -2,7 +2,7 @@ Here I write my thoughts on possible macro improvements.
 
 **Adaptive Macro Planning**
 
-It seems to be sufficiently easy for a human, through trial and error, to optimize a build given a set of well-defined constraints -- in fact, given a bot to pre-program with an opening build, a human can solve it really quickly with a few tries. These constraints may be categorized as being Economic, Tech, and Army constraints, by a given time. 
+It proves relatively easy for a human, through trial and error, to optimize a build given a set of well-defined constraints (especially with a bot to write builds into, and the ability to run test games at 4x+ speed). These constraints may be categorized as being Economic, Tech, and Army constraints, by a given time. 
 
 The primary challenge is, however, that constraints must be dynamically determined from a high-level analysis of scouting, known info, and opponent modeling. If plausible constraints can be defined, then the bot can easily generate sample builds in an attempt to satisfy them. 
 
