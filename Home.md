@@ -2,13 +2,10 @@ Welcome to the Arrakhammer wiki!
 
 Organized Table of Contents
 
-Thoughts
-
-[Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
-
-[Macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
-
-[Unit Control](https://github.com/avan994/Arrakhammer/wiki/Unit-Control)
+-Thoughts
+*[Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
+*[Macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
+*[Unit Control](https://github.com/avan994/Arrakhammer/wiki/Unit-Control)
 
 Archive
 
