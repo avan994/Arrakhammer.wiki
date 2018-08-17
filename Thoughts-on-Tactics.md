@@ -1,0 +1,41 @@
+Here I write my thoughts on tactics. I foresee that a major tactical revolution is required to bring about further progress in Zerg bots. 
+
+It is certainly of interest whether machine learning can be used to solve these problems.
+
+**Drop Tactics for Zerg**
+
+The benefits of drop tactics for Zerg are that Zerg ground units are capable of decimating buildings and missile turrets, unlike small Zerg air forces. The capacity for drop tactics should be taken into consideration by a tactical analyzer, which outputs appropriate target locations for general attacks, based on its understanding of drop capabilities. 
+
+Once target locations are assigned, fundamentally, unit drops can be considered similar to regular movement. If a ground unit path-finds that the fastest (and "safe-enough") way to travel to a target is by transport, it should do so at the last moment before air travel is necessary (unless for some reason it is slow, or big like a lurker or ultralisk), and it can unload whenever. Exiting a location can be done similarly. The basic condition for a doom drop, then, is to simply bring many overlords along. Drops would therefore arise from advanced path-finding. 
+
+It is only when escape from combat is predicted to be difficult that exiting is no longer an option. In such cases, the units may decide to fight to the death, and will be considered ineligible for transport. The overlords must flee. 
+
+**Flanking**
+
+The concept of flanking is necessary to efficient zerg play, and simple to a human -- send units around terrain, off the beaten path, to a location where they can hit, from behind, enemies that follow the beaten path. "Accidental" flanking occasionally occurs in current bots, but purposeful flanking has some advantages. To an AI, the required rule-based steps are the following:
+
+1. Predict that an enemy will follow a beaten path
+
+2. Decide whether the flanking will succeed
+
+3. Allocate sufficient units for the flanking
+
+4. Pathfind a safe way to the enemy's other side, **without getting detected**
+
+5. Maintain and guess sufficient information on enemy, in spite of fog of war
+
+6. Decide on a good location to fight, based on the army compositions
+
+7. Set up a proper formation (see below)
+
+8. Time the pincer attack correctly on both sides
+
+Notes: It would be interesting if machine learning could solve this problem. 
+
+**Opponent Modeling**
+
+As of 2018, current bots use opponent modeling to decide opening build orders, and at a low level sometimes to try to predict builds. Many such predictions are not sufficiently accurate yet to be actionable, or if they are accurate, then they cover insufficient cases. When something is unexpected, reaction will be suboptimal.
+
+**The Instability of Combat Simulation**
+
+It has been shown, in practice, that combat sim is unstable. I hypothesize that the instability is primarily due to the fog of war. Proper opponent modeling, with regards to the locations and capabilities of enemy units, should reduce the instability substantially. 
