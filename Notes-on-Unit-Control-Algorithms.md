@@ -48,7 +48,7 @@ Detect the unit that is the most behind. Send the closer units to the opposite s
 
 **When to Kite**
 
-1. "Targeted" Approach
+1. "Single Target" Approach
 
 We consider the case of a single target. The following are clear cases:
 
@@ -66,7 +66,7 @@ We consider possible measures:
 
 2. A "Pessimist" Approach
 
-If ANY single enemy worth kiting is approaching, kite. Otherwise, stand or chase based on a singular target. 
+If ANY single enemy worth kiting is approaching, kite, according to the average kiting vector over all enemies. Otherwise, stand or chase based on a singular target. 
 
 We then consider drawbacks. This approach "kites too much," but does not "kite too little." Following this rule, one may kite into disadvantageous terrain or bad formation. Additionally, if we have front-line support, backing off would disadvantage the front-line. Hence, this rule does not sufficiently consider terrain and allied context. 
 
@@ -78,7 +78,7 @@ a. Determine the presence of front-line support, locally. So long as we have fro
 
 b. Consider the level of mobility. If we have no room to kite, don't focus on kiting. If, instead, group mobility would be greatly enhanced by moving a single unit in another direction, then the unit's movement in said direction would be preferred (for example, if the unit is blocking a chokepoint with allies behind). 
 
-c. Consider the impact on formation. If kiting would negatively impact formation, typically kiting should still be done, but with a minor tendency to maintain formation added, such as a small "force" towards the right direction (for example, a basic tendency to run towards allies for help). 
+c. Consider the impact on formation. If kiting would negatively impact formation, typically kiting should still be done, but with a minor tendency to maintain formation added, such as a small "force" towards the right direction. Small-scale formation benefits can be achieved with flocking-like tendencies to run towards allies for help, and to avoid collisions. 
 
 **Scarab Dodging**
 
