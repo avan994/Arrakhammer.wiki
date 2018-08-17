@@ -1,4 +1,4 @@
-Here I write notes about micro algorithms, that I have designed, which may or may not yet have been implemented. 
+Here I write notes about micro algorithms, that I have designed, or thought about, which may or may not yet have been implemented. 
 
 **Maintaining Formation**
 
@@ -10,13 +10,15 @@ Note that due to unusual pathfinding problems with Brood War, it may be necessar
 
 **Encouraging Formation**
 
-Given that units are not in proper formation, and given a singular target position, define a "safe" formation as a concave, that is preferentially about 2-3 units thick, curled around the target. 
+Given that units are not in proper formation, and given a singular target position, define a "safe" formation as a concave, that is preferentially about 2-3 units thick, curled around the target. (A 1-unit thick concave is weak to attacks from the side)
 
 We consider especially the worst, and yet common, case "conga line." To form a concave, an option is to "rotate" the line. In a flat plain, select an appropriate central location, then rotate around said point, until termination conditions - say, a measure of concavity - is achieved locally. 
 
 We then examine other cases. In a flat plain, drawing a line between central location and target, it suffices to send left-of-line units more left, and right-of-line units more right. Hence, rotate in the direction closer to the perpendicular line.
 
 With a wall on one side, say left side, the central location must be slightly towards the wall, so that all units have a preference to go more right, and avoid it. With a wall on both sides, no action should be taken, as the units must enter into a wider area before forming. Note that a wall may also be defined as being formed from immobile units or buildings, and not just from terrain. 
+
+Note: There are indications that the encouragement of formation is something that machine learning is already capable of doing, which may be interesting to consider. 
 
 **Surrounds**
 
