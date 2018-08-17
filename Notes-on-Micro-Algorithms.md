@@ -2,7 +2,7 @@ Here I write notes about micro algorithms, that I have designed, which may or ma
 
 **Maintaining Formation**
 
-Given that units are in proper formation, and given a singular point as a target location, we will assume the path to target location is not greatly impeded by terrain, such that all units may approach it in a straight line. Then, a formation can be maintained by selecting a central unit, which will go to the singular point exactly, and having all other units approach the point plus their personal offset relative to central unit. Conceptually, the paths are parallel. 
+Given that units are in proper formation, and given a singular point as a target location, assume the path to target location is such that all units may travel along, in a straight line, without impediment. Then, a formation can be maintained by selecting a central unit, which will go to the singular point exactly, and having all other units approach the point plus their personal offset relative to central unit. Conceptually, the paths are parallel. 
 
 **Encouraging Formation**
 
