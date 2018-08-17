@@ -68,7 +68,7 @@ We consider possible measures:
 
 2. A "Pessimist" Approach
 
-If ANY single enemy worth kiting is approaching, kite, according to the average kiting vector over all enemies. Otherwise, stand or chase based on a singular target. 
+If ANY single enemy worth kiting is approaching, kite, according to the average kiting vector over all relevant enemies. Otherwise, stand or chase based on a singular target. 
 
 We then consider drawbacks. This approach "kites too much," but does not "kite too little." Following this rule, one may kite into disadvantageous terrain or bad formation. Additionally, if we have front-line support, backing off would disadvantage the front-line. Hence, this rule does not sufficiently consider terrain and allied context. 
 
