@@ -1,8 +1,4 @@
-Here I write notes about micro algorithms which are of interest to me, but which may or may not yet have been implemented.
-
-**Surrounds**
-
-Detect the unit that is the most behind. Send the closer units to the opposite side of the enemy relative to the most behind unit. End the surround when an appropriate termination condition is satisfied -- for example, perhaps a sufficient number of units have gotten in range. Locally, a single unit may be allowed to stop under the right conditions, so long as it does not impede fellow units. 
+Here I write notes about micro algorithms, that I have designed, which may or may not yet have been implemented. 
 
 **Maintaining Formation**
 
@@ -18,9 +14,9 @@ We then examine other cases. In a flat plain, drawing a line between central loc
 
 With a wall on one side, say left side, the central location must be slightly towards the wall, so that all units have a preference to go more right, and avoid it. With a wall on both sides, no action should be taken, as the units must enter into a wider area before forming. Note that a wall may also be defined as being formed from immobile units or buildings, and not just from terrain. 
 
-**Scarab Dodging**
+**Surrounds**
 
-The simple-yet-effective concept I implemented for scarab dodging is to predict the scarab's future position using its location. This achieves the goal of dodging the scarab if it is a threat, and not overreacting if it isn't, as a scarab tends to fizzle, and can only have one target. This has the drawback of requiring a unit to have sufficient movement speed to escape the scarab, however. Slower units, like workers, are advised to run preemptively. 
+Detect the unit that is the most behind. Send the closer units to the opposite side of the enemy relative to the most behind unit. End the surround when an appropriate termination condition is satisfied -- for example, perhaps a sufficient number of units have gotten in range. Locally, a single unit may be allowed to stop under the right conditions, so long as it does not impede fellow units. 
 
 **When to Kite**
 
@@ -55,3 +51,7 @@ a. Determine the presence of front-line support, locally. So long as we have fro
 b. Consider the level of mobility. If we have no room to kite, don't focus on kiting. If, instead, group mobility would be greatly enhanced by moving a single unit in another direction, then the unit's movement in said direction would be preferred (for example, if the unit is blocking a chokepoint with allies behind). 
 
 c. Consider the impact on formation. If kiting would negatively impact formation, typically kiting should still be done, but with a minor tendency to maintain formation added, such as a small "force" towards the right direction (for example, a basic tendency to run towards allies for help). 
+
+**Scarab Dodging**
+
+The simple-yet-effective concept I implemented for scarab dodging is to predict the scarab's future position using its location. This achieves the goal of dodging the scarab if it is a threat, and not overreacting if it isn't, as a scarab tends to fizzle, and can only have one target. This has the drawback of requiring a unit to have sufficient movement speed to escape the scarab, however. Slower units, like workers, are advised to run preemptively. 
