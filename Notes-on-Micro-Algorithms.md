@@ -24,15 +24,30 @@ The simple-yet-effective concept I implemented for scarab dodging is to predict 
 
 **When to Kite**
 
-The following are clear cases:
+1. "Targeted" Approach
+We consider the case of a single target. The following are clear cases:
 
-1. If the enemy has exceeding higher range, do not kite it much. 
-2. If the enemy has both less range and less movement speed, kite it. 
+1. If the enemy has exceeding higher range, do not kite (much).
+2. If the enemy has both less range and less movement speed, kite.
 
 Beyond that, we must also consider the attack speed, because many units must stop moving to attack -- moving is typically slower than a continuous attack. Suppose the enemy has only as much as a small range advantage. Its movement speed advantage does not factor in much.
 
-3. If the enemy has faster attack speed, it is worth it to kite it. 
-4. It follows that if the enemy has slower attack speed, or is running away, it is best to chase it preemptively instead, to avoid being kited.
+3. If the enemy has faster attack speed, kite.
+4. It follows that if the enemy has slower attack speed, or is running away, chase.
 
-Now, this is for a single enemy. One must decide a sufficient measure to kite, chase, or stand, against many enemies. 
+We consider drawbacks. Against many enemies, this approach may both kite too much, and too little. One must decide a sufficient measure to kite, chase, or stand, against many enemies. In particular, this approach tends to "chase" too much into risky situations, and also kite despite having front-line or terrain support. 
 
+We consider possible measures: 
+
+2. A "Pessimist" Approach
+If ANY single enemy worth kiting is approaching, kite. Otherwise, stand or chase based on a singular target. 
+
+We then consider drawbacks. This approach "kites too much," but does not "kite too little." Following this rule, one may kite into disadvantageous terrain or bad formation. Additionally, if we have front-line support, backing off would disadvantage the front-line. Hence, this rule does not sufficiently consider terrain and allied context. 
+
+3. "Tactical" Adjustments
+
+We start then with a "pessimist" approach, and then apply tactical analysis. Required tactical analysis would, in theory, include the following considerations:
+
+-Determine the presence of front-line support. So long as we have front-line, kiting away is unnecessary. 
+-Consider the level of mobility. If we have no room to kite, don't focus on kiting. If, instead, group mobility would be greatly enhanced by moving a single unit in another direction, then the unit's movement in said direction would be preferred (for example, if the unit is blocking a chokepoint with allies behind). 
+-Consider the impact on formation. If kiting would negatively impact formation, typically kiting should still be done, but with a minor tendency to maintain formation added, such as a small "force" towards the right direction (for example, a basic tendency to run towards allies for help). 
