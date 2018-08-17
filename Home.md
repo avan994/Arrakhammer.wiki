@@ -24,6 +24,7 @@ See the old changelog and To-Do list for in-depth details.
 Setup
 
 Refer to Steamhammer or UAB documentation: 
+
 http://satirist.org/ai/starcraft/steamhammer/ 
 https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions 
 
