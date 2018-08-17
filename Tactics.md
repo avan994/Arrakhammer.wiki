@@ -26,7 +26,7 @@ The concept of flanking is necessary to efficient zerg play, and simple to a hum
 
 6. Decide on a good location to fight, based on the army compositions
 
-7. Set up a proper formation (see below)
+7. Set up a proper formation (see Unit Control notes)
 
 8. Time the pincer attack correctly on both sides
 
