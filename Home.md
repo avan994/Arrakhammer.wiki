@@ -1,5 +1,10 @@
 Welcome to the Arrakhammer wiki! 
 
+For Setup: Please refer to Steamhammer and/or UAB documentation.
+
+http://satirist.org/ai/starcraft/steamhammer/ 
+https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions 
+
 Thoughts & Plans
 * [Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
 * [Macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
@@ -14,11 +19,6 @@ Archive
 Bot Description
 
 Zerg macro-oriented bot based on Steamhammer 1.2.2. 
-
-Setup: Please refer to Steamhammer and/or UAB documentation: 
-
-http://satirist.org/ai/starcraft/steamhammer/ 
-https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions 
 
 Since Steamhammer 1.2.2., notable new bot features include:
 
