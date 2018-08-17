@@ -15,7 +15,7 @@ Bot Description
 
 Zerg macro-oriented bot based on Steamhammer 1.2.2. 
 
-Setup: Refer to Steamhammer or UAB documentation: 
+Setup: Please refer to Steamhammer and/or UAB documentation: 
 
 http://satirist.org/ai/starcraft/steamhammer/ 
 https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions 
