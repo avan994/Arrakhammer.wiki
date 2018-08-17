@@ -1,6 +1,6 @@
 Welcome to the Arrakhammer wiki! 
 
-Organized Wiki Contents:
+Table of Contents:
 
 Thoughts
 * [Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
