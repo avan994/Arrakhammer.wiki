@@ -1,7 +1,5 @@
 Welcome to the Arrakhammer wiki! 
 
-Bot Status (8/16/2018): Setting up bot again and investigating its functionality. Development will resume afterwards. 
-
 ---
 
 Bot Description
