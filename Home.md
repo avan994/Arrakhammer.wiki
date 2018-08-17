@@ -13,7 +13,16 @@ Archive
 
 Bot Description
 
-Zerg macro-oriented bot based on Steamhammer 1.2.2. Since Steamhammer 1.2.2., notable new bot features include:
+Zerg macro-oriented bot based on Steamhammer 1.2.2. 
+
+Setup
+
+Refer to Steamhammer or UAB documentation: 
+
+http://satirist.org/ai/starcraft/steamhammer/ 
+https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions 
+
+Since Steamhammer 1.2.2., notable new bot features include:
 
 * Queens and infested terrans
 * Zergling runbies
@@ -25,15 +34,6 @@ Zerg macro-oriented bot based on Steamhammer 1.2.2. Since Steamhammer 1.2.2., no
 * Zergling surrounds
 
 See the old changelog for in-depth details about pre-Github changes. See the To-Do list page for logged, upcoming plans.
-
----
-
-Setup
-
-Refer to Steamhammer or UAB documentation: 
-
-http://satirist.org/ai/starcraft/steamhammer/ 
-https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions 
 
 ---
 
