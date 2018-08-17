@@ -1,28 +1,6 @@
-Here I write my thoughts about unit control problems. Some are implemented already - most are likely not. 
+Here I write my thoughts about low-level unit control problems. Higher-level unit control problems may be found in the "Thoughts on Tactics" page instead. Some are implemented already - most are likely not. 
 
 ---
-
-**Flanking**
-
-The concept of flanking is necessary to efficient zerg play, and simple to a human -- send units around terrain, off the beaten path, to a location where they can hit, from behind, enemies that follow the beaten path. "Accidental" flanking occasionally occurs in current bots, but purposeful flanking has some advantages. To an AI, the required rule-based steps are the following:
-
-1. Predict that an enemy will follow a beaten path
-
-2. Decide whether the flanking will succeed
-
-3. Allocate sufficient units for the flanking
-
-4. Pathfind a safe way to the enemy's other side, **without getting detected**
-
-5. Maintain and guess sufficient information on enemy, in spite of fog of war
-
-6. Decide on a good location to fight, based on the army compositions
-
-7. Set up a proper formation (see below)
-
-8. Time the pincer attack correctly on both sides
-
-Notes: It would be interesting if machine learning could solve this problem. 
 
 **Maintaining Formation**
 
