@@ -1,17 +1,15 @@
 Welcome to the Arrakhammer wiki! 
 
-Organized Table of Contents
+Organized Wiki Contents:
 
--Thoughts
-*[Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
-*[Macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
-*[Unit Control](https://github.com/avan994/Arrakhammer/wiki/Unit-Control)
+Thoughts
+* [Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
+* [Macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
+* [Unit Control](https://github.com/avan994/Arrakhammer/wiki/Unit-Control)
 
 Archive
-
-[Old Changelog](https://github.com/avan994/Arrakhammer/wiki/Pre-GitHub-Changelog)
-
-[Old To-Do List](https://github.com/avan994/Arrakhammer/wiki/To-Do-List)
+* [Old Changelog](https://github.com/avan994/Arrakhammer/wiki/Pre-GitHub-Changelog)
+* [Old To-Do List](https://github.com/avan994/Arrakhammer/wiki/To-Do-List)
 
 ---
 
