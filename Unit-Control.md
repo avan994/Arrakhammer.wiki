@@ -63,3 +63,9 @@ c. Consider the impact on formation. If kiting would negatively impact formation
 **Scarab Dodging**
 
 The simple-yet-effective concept I implemented for scarab dodging is to predict the scarab's future position using its location. This achieves the goal of dodging the scarab if it is a threat, and not overreacting if it isn't, as a scarab tends to fizzle, and can only have one target. This has the drawback of requiring a unit to have sufficient movement speed to escape the scarab, however. Slower units, like workers, are advised to run preemptively. 
+
+**Targeting -- Walls and Focus Fire**
+
+Some bots still need to decide whether to attack a wall. Wall detection is easy enough. Simply iterate through all relevant enemy buildings, checking if their edges are connected to distinctively low mobility regions -- whether that be other buildings or terrain. An anti-self-walling mechanism can be constructed in a similar fashion.
+
+Regarding focus fire, we consider a simple case, where there is no artillery behind a front line to be concerned about -- say, all enemy units are identical, but with varying values. Focus firing should arise organically from, first, keeping track of allied targets, and second, selecting the weakest enemy unit, scaled by their value. 
