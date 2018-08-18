@@ -32,7 +32,7 @@ Detect the unit that is the most behind. Send the closer units to the opposite s
 
 We consider the case of a single target. The following are clear cases:
 
-1. If the enemy has exceeding higher range, do not kite (much).
+1. If the enemy has exceptionally higher range, do not kite (much).
 2. If the enemy has both less range and less movement speed, kite.
 
 Beyond that, we must also consider the attack speed, because many units must stop moving to attack -- moving is typically slower than a continuous attack. Suppose the enemy has only as much as a small range advantage. Its movement speed advantage does not factor in much.
