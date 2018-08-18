@@ -14,7 +14,7 @@ Machine learning may prove to be useful here for determining constraints, if inp
 
 3. Army: Specific supply count or "combat score" by a given time. 
 
-Once constraints are defined, the bot can algorithmically determine the requirements and the latest times to acquire the needed technologies, the latest time to begin army production, and then fill in the holes with economic requirements. 
+Once constraints are defined, the bot can algorithmically determine the requirements and the latest times to acquire the needed technologies, the latest time to begin army production (in the case of zerg, at least), and then fill in the holes with economic requirements. 
 
 **Queue Mining**
 
