@@ -28,7 +28,7 @@ Detect the unit that is the most behind. Send the closer units to the opposite s
 
 **When to Kite**
 
-1. "Single Target" Approach
+Stage 1. "Single Target" Approach
 
 We consider the case of a single target. The following are clear cases:
 
@@ -44,13 +44,13 @@ We consider drawbacks. Against many enemies, this approach may both kite too muc
 
 We consider possible measures: 
 
-2. A "Pessimist" Approach
+Stage 2. A "Pessimist" Approach
 
-If ANY single enemy worth kiting is approaching, kite, according to the average kiting vector over all relevant enemies. Otherwise, stand or chase based on a singular target. 
+If ANY single enemy worth kiting is approaching, kite, according to the **average** kiting vector over all relevant enemies. Otherwise, stand or chase based on a singular target. 
 
 We then consider drawbacks. This approach "kites too much," but does not "kite too little." Following this rule, one may kite into disadvantageous terrain or bad formation. Additionally, if we have front-line support, backing off would disadvantage the front-line. Hence, this rule does not sufficiently consider terrain and allied context. 
 
-3. "Tactical" Adjustments
+Stage 3. "Tactical" Adjustments
 
 We start then with a "pessimist" approach, and then apply tactical analysis. Required tactical analysis would, in theory, include the following considerations:
 
