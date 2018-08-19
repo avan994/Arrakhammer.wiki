@@ -19,7 +19,7 @@ Assignment of Target Locations to Clusters of Units
 * Estimates, or takes as input estimates of, important uncertainties
 * Outputs a target location, and task metadata, for every unit
 
-Clustering may occur naturally through similar assignments, though the tactical analyzer may decide to "group" units together for its decisions. If the programmer wishes, it may also choose to assign targets to existing clusters, which then delegate them to the units. 
+Currently this assignment is handled by the combat commander in Steamhammer, which in most cases targets the main enemy base(s) without exception. Clustering may occur naturally through similar assignments, though the tactical analyzer may decide to "group" units together for its decisions. If the programmer wishes, it may also choose to assign targets to existing clusters, which then delegate them to the units. 
 
 Assignment of Goals for Production
 * Inputs the current game state and prior knowledge
@@ -53,6 +53,19 @@ The concept of flanking is necessary to efficient zerg play, and simple to a hum
 7. Set up a proper formation (see Unit Control notes)
 
 8. Time the pincer attack correctly on both sides
+
+
+**Bucket List of Other Smart Tactics Decisions**
+
+* Avoiding a deadly chokepoint, and taking the long way around instead
+* Contains, and/or waiting for the enemy at a favorable battle location
+* Setting up an ambush
+* Allocating units for defense well in advance of an unseen threat
+* Assigning tactical defensive/offensive positions for units (lurkers near ramp, siege tanks up a cliff)
+* Counterattacks or base trades
+* Avoiding heavily defended enemy bases and attacking poorly defended ones
+* Clearing out spider mines with a drone and an overlord
+
 
 **Opponent Modeling**
 
