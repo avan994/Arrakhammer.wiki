@@ -8,7 +8,7 @@ The benefits of drop tactics for Zerg are that Zerg ground units are capable of 
 
 Once target locations are assigned, fundamentally, unit drops can be considered similar to regular movement. If a ground unit path-finds that the fastest (and "safe-enough") way to travel to a target is by transport, it should do so at the last moment before air travel is necessary (unless for some reason it is slow, or big like a lurker or ultralisk), and it can unload whenever. Exiting a location can be done similarly. The basic condition for a doom drop, then, is to simply bring many overlords along. Drops would therefore arise from advanced path-finding. 
 
-It is only when escape from combat is predicted to be difficult that exiting is no longer an option. In such cases, the units may decide to fight to the death, and will be considered ineligible for transport. The overlords must flee. 
+It is only when escape from combat is predicted to be difficult that exiting is no longer an option. In such cases, the units may decide to fight to the death, and will be considered ineligible for transport. The overlords must flee. In a small attack, the defiler should just leave with the overlord. 
 
 **Flanking**
 
