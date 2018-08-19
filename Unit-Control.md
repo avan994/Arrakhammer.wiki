@@ -1,4 +1,4 @@
-Here I write my thoughts about low-level unit control problems. Higher-level unit control problems may be found in the "Thoughts on Tactics" page instead. Some are implemented already - most are likely not. 
+Here I write my thoughts about low-level unit control problems. Higher-level unit control problems may be found in the "[Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)" page instead. Some are implemented already - most are likely not. 
 
 ---
 
