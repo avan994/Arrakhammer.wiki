@@ -12,17 +12,19 @@ It is only when escape from combat is predicted to be difficult that exiting is 
 
 **Thoughts regarding Structuring Tactical Analyzers**
 
-Many things could be termed as a tactical analyzer. In the context of the Steamhammer Zerg family, needed tactical analyzers may handle the following cases, and at a fundamental level would input and output the following:
+Many things could be termed as a tactical analyzer. In the context of the Steamhammer Zerg family, needed tactical analyzers may handle the following cases, and would input and output the following:
 
 Assignment of Target Locations to Clusters of Units
 * Inputs the current game state
 * Estimates, or takes as input estimates of, important uncertainties
-* Outputs a target location for every unit, which clusters them naturally through similar assignments
+* Outputs a target location for every unit
+
+Clustering may occur naturally through similar assignments, though the tactical analyzer may decide to "group" units together for its decisions. If the programmer wishes, it may also choose to assign targets to existing clusters, which then delegate them to the units. 
 
 Assignment of Goals for Production
 * Inputs the current game state
 * Estimates, or takes as input estimates of, important uncertainties
-* Outputs a set of constraints/goals for [macro](https://github.com/avan994/Arrakhammer/wiki/Macro) to achieve
+* Outputs a set of high-level constraints/goals for [macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
 
 Estimation of Important Uncertainties
 * Inputs the current game state
