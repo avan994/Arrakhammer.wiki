@@ -6,7 +6,7 @@ It proves relatively easy for a human, through trial and error, to optimize a bu
 
 The primary challenge is, however, that constraints must be dynamically determined from a high-level analysis of scouting, known info, and opponent modeling. If plausible constraints can be defined, then the bot can easily generate sample builds in an attempt to satisfy them. 
 
-Machine learning may prove to be useful here for determining constraints, if inputs and outputs can be appropriately defined for machine learning. Possible constraint definitions may include the following:
+Machine learning may prove to be useful here for determining constraints, if inputs and outputs can be appropriately defined for machine learning, and sufficient computing power and data are provided. I imagine, with current algorithms that I know of, the necessary computing power/data would be too large due to the space that it would need to explore. Possible constraint definitions may include the following:
 
 1. Economic: Number of hatcheries/harvesting drones by a given time. Note that with infinite minerals, one would normally build as many hatcheries as possible, disregarding drone count. A typical constraint might simply be "acquire as many active drones/hatcheries as possible by a given time."
 
