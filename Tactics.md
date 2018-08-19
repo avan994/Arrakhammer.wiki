@@ -12,7 +12,7 @@ It is only when escape from combat is predicted to be difficult that exiting is 
 
 **Thoughts regarding Structuring Tactical Analyzers**
 
-Many things could be termed as a tactical analyzer. In the context of the Steamhammer Zerg family, needed tactical analyzers may handle the following cases, and would input and output the following:
+Many things could be termed as a tactical analyzer. In the context of the Steamhammer Zerg family, I imagine tactical analyzers may handle the following cases, and would input and output the following:
 
 Assignment of Target Locations to Clusters of Units
 * Inputs the current game state and prior knowledge
