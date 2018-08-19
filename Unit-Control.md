@@ -66,7 +66,7 @@ c. Consider the impact on formation. If kiting would negatively impact formation
 
 **Scarab Dodging**
 
-The simple-yet-effective concept I implemented for scarab dodging is to predict the scarab's future position using its location. This achieves the goal of dodging the scarab if it is a threat, and not overreacting if it isn't, as a scarab tends to fizzle, and can only have one target. This has the drawback of requiring a unit to have sufficient movement speed to escape the scarab, however. Slower units, like workers, are advised to run preemptively. 
+The simple-yet-effective concept I implemented for scarab dodging is to predict the scarab's future position using its location and velocity. This achieves the goal of dodging the scarab if it is a threat, and not overreacting if it isn't, as a scarab tends to fizzle, and can only have one target. This has the drawback of requiring a unit to have sufficient movement speed to escape the scarab, however. Slower units, like workers, are advised to run preemptively. 
 
 **Targeting -- Walls and Focus Fire**
 
