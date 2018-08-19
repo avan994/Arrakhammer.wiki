@@ -17,7 +17,7 @@ Many things could be termed as a tactical analyzer. In the context of the Steamh
 Assignment of Target Locations to Clusters of Units
 * Inputs the current game state and prior knowledge
 * Estimates, or takes as input estimates of, important uncertainties
-* Outputs a target location for every unit
+* Outputs a target location, and task metadata, for every unit
 
 Clustering may occur naturally through similar assignments, though the tactical analyzer may decide to "group" units together for its decisions. If the programmer wishes, it may also choose to assign targets to existing clusters, which then delegate them to the units. 
 
