@@ -26,6 +26,11 @@ Note: There are indications that the encouragement of formation is something tha
 
 Detect the unit that is the most behind. Send the closer units to the opposite side of the enemy relative to the most behind unit. End the surround when an appropriate termination condition is satisfied -- for example, perhaps a sufficient number of units have gotten in range. Locally, a single unit may be allowed to stop under the right conditions, so long as it does not impede fellow units. The surround will happen like water flowing through the cracks -- the only complication is the termination condition. 
 
+Regarding terminations conditions, reasonable ones would likely include considerations of the following:
+
+1. A sufficient number of enemy units are surrounded, locally. This condition must kick in if we have far more units than there are enemy units to surround. 
+2. A sufficient number of allies have gotten into attack range, locally. This condition must kick in if we have far fewer units than enemy units to surround. 
+
 **Mutalisk Circling**
 
 Simple enough with potential fields -- select, say, a point source (average position of threatening enemies), and a point drain (average position of workers). This generates a field that converges on the drain (except for exactly along the line through both points, on the side of the source, which can be exited with a random, small perturbation). Make the mutalisks follow this potential field when they are in doubt about fighting. 
