@@ -27,7 +27,7 @@ Assignment of Goals for Production
 * Outputs a set of high-level constraints/goals for [macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
 
 Estimation of Important Uncertainties
-* Inputs the current game state
+* Inputs the current game state and prior knowledge
 * Constructs, and updates, an opponent model
 * Outputs an estimate of uncertainties based on opponent model
 
