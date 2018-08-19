@@ -2,14 +2,6 @@ Here I write my thoughts on tactics. I foresee that a major tactical revolution 
 
 It is certainly of interest whether machine learning can be used to solve these problems.
 
-**Drop Tactics for Zerg**
-
-The benefits of drop tactics for Zerg are that Zerg ground units are capable of decimating buildings and missile turrets, unlike small Zerg air forces. The capacity for drop tactics should be taken into consideration by a tactical analyzer, which outputs appropriate target locations for general attacks, based on its understanding of drop capabilities. 
-
-Once target locations are assigned, fundamentally, unit drops can be considered similar to regular movement. If a ground unit path-finds that the fastest (and "safe-enough") way to travel to a target is by transport, it should do so at the last moment before air travel is necessary (unless for some reason it is slow, or big like a lurker or ultralisk), and it can unload whenever. Exiting a location can be done similarly. The basic condition for a doom drop, then, is to simply bring many overlords along. Drops would therefore arise from advanced path-finding. 
-
-It is only when escape from combat is predicted to be difficult that exiting is no longer an option. In such cases, the units may decide to fight to the death, and will be considered ineligible for transport. The overlords must flee. In a small attack, the defiler should just leave with the overlord. 
-
 **Thoughts regarding Structuring Tactical Analyzers**
 
 Many things could be termed as a tactical analyzer. In the context of the Steamhammer Zerg family, I imagine tactical analyzers may handle the following cases, and would input and output the following:
@@ -57,6 +49,14 @@ The concept of flanking is necessary to efficient zerg play, and simple to a hum
 7. Set up a proper formation (see Unit Control notes)
 
 8. Time the pincer attack correctly on both sides
+
+**Drop Tactics for Zerg**
+
+Drop tactics are expensive for Zerg to get the tech for, but in the late game, are an effective way to break through certain variations of enemy turtling. Zerg ground units are capable of decimating buildings and missile turrets, unlike small Zerg air forces. The capacity for drop tactics should be taken into consideration by a tactical analyzer, which outputs appropriate target locations for general attacks, based on its understanding of drop capabilities. 
+
+Once target locations are assigned, fundamentally, unit drops can be considered similar to regular movement. If a ground unit path-finds that the fastest (and "safe-enough") way to travel to a target is by transport, it should do so at the last moment before air travel is necessary (unless for some reason it is slow, or big like a lurker or ultralisk), and it can unload whenever. Exiting a location can be done similarly. The basic condition for a doom drop, then, is to simply bring many overlords along. Drops would therefore arise from advanced path-finding. 
+
+It is only when escape from combat is predicted to be difficult that exiting is no longer an option. In such cases, the units may decide to fight to the death, and will be considered ineligible for transport. The overlords must flee. In a small attack, the defiler should just leave with the overlord. 
 
 
 **Bucket List of Other Smart Tactics Decisions**
