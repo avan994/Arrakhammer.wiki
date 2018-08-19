@@ -10,6 +10,30 @@ Once target locations are assigned, fundamentally, unit drops can be considered 
 
 It is only when escape from combat is predicted to be difficult that exiting is no longer an option. In such cases, the units may decide to fight to the death, and will be considered ineligible for transport. The overlords must flee. In a small attack, the defiler should just leave with the overlord. 
 
+**Thoughts regarding Structuring Tactical Analyzers**
+
+Many things could be termed as a tactical analyzer. In the context of the Steamhammer Zerg family, needed tactical analyzers may handle the following cases:
+
+Assignment of Target Locations to Clusters within Squads. 
+* Inputs the current game state
+* Estimates, or takes as input estimates of, important uncertainties
+* Outputs a target location for every unit 
+By outputting a target location for every unit, units will cluster naturally by receiving the same assignments.
+
+Assignment of Goals for Production
+* Inputs the current game state
+* Estimates, or takes as input estimates of, important uncertainties
+* Outputs a set of constraints/goals for macro to achieve
+See the Macro page for more details on a possible design for "Adaptive Macro Control."
+
+Estimation of Important Uncertainties
+* Inputs the current game state
+* Constructs, and updates, an opponent model
+* Outputs an estimate of uncertainties based on opponent model
+
+
+ 
+
 **Flanking**
 
 The concept of flanking is necessary to efficient zerg play, and simple to a human -- send units around terrain, off the beaten path, to a location where they can hit, from behind, enemies that follow the beaten path. "Accidental" flanking occasionally occurs in current bots, but purposeful flanking has some advantages. To an AI, the required rule-based steps are the following:
