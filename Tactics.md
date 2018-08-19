@@ -22,8 +22,7 @@ Assignment of Target Locations to Clusters of Units
 Assignment of Goals for Production
 * Inputs the current game state
 * Estimates, or takes as input estimates of, important uncertainties
-* Outputs a set of constraints/goals for macro to achieve
-See the Macro page for more details on a possible design for "Adaptive Macro Control."
+* Outputs a set of constraints/goals for [macro](https://github.com/avan994/Arrakhammer/wiki/Macro) to achieve
 
 Estimation of Important Uncertainties
 * Inputs the current game state
