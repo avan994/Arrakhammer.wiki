@@ -26,6 +26,10 @@ Note: There are indications that the encouragement of formation is something tha
 
 Detect the unit that is the most behind. Send the closer units to the opposite side of the enemy relative to the most behind unit. End the surround when an appropriate termination condition is satisfied -- for example, perhaps a sufficient number of units have gotten in range. Locally, a single unit may be allowed to stop under the right conditions, so long as it does not impede fellow units. 
 
+**Mutalisk Circling**
+
+Simple enough with potential fields -- select, say, a point source (average position of threatening enemies), and a point drain (average position of workers). This generates a field that converges on the drain, no matter where the mutalisk is. Make the mutalisks follow this potential field when they are in doubt about fighting. 
+
 **When to Kite**
 
 Stage 1. "Single Target" Approach
@@ -69,7 +73,3 @@ The simple-yet-effective concept I implemented for scarab dodging is to predict 
 Some bots still need to decide whether to attack a wall. Wall detection is easy enough. Simply iterate through all relevant enemy buildings, checking if their edges are connected to distinctively low mobility regions -- whether that be other buildings or terrain. An anti-self-walling mechanism can be constructed in a similar fashion.
 
 Regarding focus fire, we consider a simple case, where there is no artillery behind a front line to be concerned about -- say, all enemy units are identical, but with varying values. Focus firing should arise organically from, first, keeping track of allied targets, and second, selecting the lowest-HP (including allied target damage values) enemy unit, scaled by their value. 
-
-**Mutalisk Circling**
-
-Simple enough with potential fields -- select, say, a point source (average position of threatening enemies), and a point drain (average position of workers). This generates a field that converges on the drain, no matter where the mutalisk is. Make the mutalisks follow this potential field when they are in doubt about fighting. 
