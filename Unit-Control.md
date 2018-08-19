@@ -26,10 +26,10 @@ Note: There are indications that the encouragement of formation is something tha
 
 Detect the unit that is the most behind. Send the closer units to the opposite side of the enemy relative to the most behind unit. End the surround when an appropriate termination condition is satisfied -- for example, perhaps a sufficient number of units have gotten in range. Locally, a single unit may be allowed to stop under the right conditions, so long as it does not impede fellow units. The surround will happen like water flowing through the cracks -- the only complication is the termination condition. 
 
-Regarding terminations conditions, reasonable ones would likely include considerations of the following:
+Regarding terminations conditions, reasonable ones would likely be: 
 
-1. A sufficient number of enemy units are surrounded, locally. This condition must kick in if we have far more units than there are enemy units to surround. 
-2. A sufficient number of allies have gotten into attack range, locally. This condition must kick in if we have far fewer units than enemy units to surround. 
+1. A sufficient number of enemy units are surrounded, locally. Considered if we have far more units than enemies.
+2. A sufficient number of allies are in attack range, locally. Considered if we have far fewer units than enemies.
 
 **Mutalisk Circling**
 
