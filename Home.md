@@ -12,7 +12,7 @@ Thoughts & Plans
 
 Archive
 * [Changelog](https://github.com/avan994/Arrakhammer/wiki/Pre-GitHub-Changelog) (2016-'17)
-* [To-Do List](https://github.com/avan994/Arrakhammer/wiki/To-Do-List) (2016-'17)
+* [To-Do List](https://github.com/avan994/Arrakhammer/wiki/Old-To-Do-List) (2016-'17)
 
 ---
 
