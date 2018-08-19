@@ -62,9 +62,9 @@ A basic opponent model may take on the prediction of an opponent's current state
 
 1. Economic state, now and later, in workers/bases/resources
 
-2. Technology access, and tech goals
+2. Technology access, and tech goals by a certain time
 
-3. Exact units, and unit production goals
+3. Exact units, and unit production goals by a certain time
 
 **The Instability of Combat Simulation**
 
