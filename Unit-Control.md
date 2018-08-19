@@ -28,7 +28,7 @@ Detect the unit that is the most behind. Send the closer units to the opposite s
 
 **Mutalisk Circling**
 
-Simple enough with potential fields -- select, say, a point source (average position of threatening enemies), and a point drain (average position of workers). This generates a field that converges on the drain (except for along the line through both points on the side of the drain, which can be exited with a random, small perturbation). Make the mutalisks follow this potential field when they are in doubt about fighting. 
+Simple enough with potential fields -- select, say, a point source (average position of threatening enemies), and a point drain (average position of workers). This generates a field that converges on the drain (except for exactly along the line through both points on the side of the drain, which can be exited with a random, small perturbation). Make the mutalisks follow this potential field when they are in doubt about fighting. 
 
 **When to Kite**
 
