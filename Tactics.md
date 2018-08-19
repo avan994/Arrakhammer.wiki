@@ -58,6 +58,14 @@ The concept of flanking is necessary to efficient zerg play, and simple to a hum
 
 As of 2018, current bots use opponent modeling to decide opening build orders. This has largely been a successful venture, for solid openings. Opponent modeling has also been used to try to predict builds, but many such predictions are not sufficiently accurate, or if they are accurate, then they cover insufficient cases. When something is unexpected, reaction tends to be suboptimal.
 
+A basic opponent model may take on the prediction of an opponent's current state, and future goals, as defined as:
+
+1. Economic state, now and later, in workers/bases/resources
+
+2. Technology access, and tech goals
+
+3. Exact units, and unit production goals
+
 **The Instability of Combat Simulation**
 
 It has been shown, in practice, that combat sim is unstable. I hypothesize that the instability is primarily due to the fog of war. Proper opponent modeling, with regards to the locations and capabilities of enemy units, should reduce the instability substantially. 
