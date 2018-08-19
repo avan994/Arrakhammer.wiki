@@ -20,7 +20,7 @@ Once constraints are defined, the bot can algorithmically determine the requirem
 
 Low saturation has, in practice, been found as good for my zerg bot, but mineral locking has also had minimal benefits at low saturation. I noticed it was not yet investigated whether queue mining is effective at low saturation. I hypothesize that one could reach near-optimal saturation with as few as 3 workers per 2 mineral patches with queue mining. 
 
-I have implemented a queue-like version that does not include a queue. After some consideration, I determined that for robustness in the case of mineral fields at unusual (small or large) distances away from a base, a priority queue system, combined with a time slot allocation computation, and a dynamically computed max worker per field limit, would be required. Nonetheless, I think I will proceed with using my implementation for now. 
+I have implemented a queue-like version that does not include a queue. After some consideration, I determined that for robustness in the case of mineral fields at unusual (small or large) distances away from a base, a priority queue system, combined with a time slot allocation computation, and a dynamically computed max worker per field limit, would be required. Nonetheless, I think I will proceed with testing my implementation for now. 
 
 **Reducing Worker Transfers**
 
