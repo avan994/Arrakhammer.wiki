@@ -34,7 +34,9 @@ Estimation of Important Uncertainties
 
 **Interception**
 
-If a force is already behind the enemy force, and it is implausible to directly engage the enemy, then it can prevent enemy units from further reinforcing their friends ahead. This is best achieved by a zergling or mutalisk group roaming the map. Prime and high-priority targets are stray marines, siege tanks, zealots, and dragoons, as enemy deathballs can get out of hand.
+If a force is already behind the enemy force, and it is implausible to directly engage the enemy, then it can prevent enemy units from further reinforcing their friends ahead. This is best achieved by a zergling or mutalisk group roaming the map. Prime and high-priority targets are stray marines, siege tanks, zealots, and dragoons, as enemy deathballs can get out of hand. 
+
+Conceptually, it is somewhat similar to flanking, as described below.
 
 **Flanking**
 
