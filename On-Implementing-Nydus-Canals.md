@@ -8,9 +8,9 @@ If its only goal is to get to the location as fast as possible, it will have to 
 
 For relative robustness, one should estimate the time each method takes with the ground path distances. Then, note the time it takes to reach a canal, travel through the network, and then reach the point from the other side of the network. 
 
-Does it have to do so for every possible canal exit? For arbitrary networks, if we are concerned about optimal solutions, yes But for a fully connected "centralized" or "circular" network (described further below), assuming negligible in-network travel time, it shouldn't. A "region" can be mapped to the closest canal, and a target location can identify its containing region. Then the unit simply needs to get to the nearest canal and follow the network. 
+Does it have to do so for every possible canal exit? For arbitrary networks, if we are concerned about optimal solutions, yes. But for a fully connected "centralized" or "circular" network (described further below), assuming negligible in-network travel time, it shouldn't. A "region" can be mapped to the closest canal, and a target location can identify its containing region. Then the unit simply needs to get to the nearest canal and follow the network. 
 
-The network time is largely irrelevant (compared to travel time) for typical cases of small networks and small traffic -- I note why this will be the typical case further below. 
+The network time is largely irrelevant (compared to travel time) for typical cases of small networks and small traffic -- I note why this will be the typical case in one of the sections below. 
 
 Other Notes:
 
