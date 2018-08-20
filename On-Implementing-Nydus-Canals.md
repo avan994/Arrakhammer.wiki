@@ -44,11 +44,11 @@ Cons: An extremely large circular network (60+ nodes) may have intolerable trave
 
 Construct a Nydus only when and where we decide we need it. For example, if we can make up the cost by transferring workers - typically, from a base that is about to mine out to a new base. It can also be from the primary macro hive cluster to a new base, enabling the macro hatcheries to produce immediate drones for the new base. 
 
-Pros: Minimalist. Pays for its own costs. 
+Pros: Minimalist. Pays for its own costs. Good way to start off the network. 
 
 Cons: Bases mine out infrequently. Not guaranteed that the network will be connected everywhere. Hard to code and replace. May need to check every canal. 
 
-Now, the Cost-Saving network is mostly compatible with being turned into a Linear network. 
+The Cost-Saving network is mostly compatible with being transformed into a Linear network later in the game. 
 
 **Nydus Priority Queue and Network Time**
 
