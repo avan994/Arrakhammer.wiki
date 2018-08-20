@@ -14,7 +14,9 @@ The network time is largely irrelevant (compared to travel time) for typical cas
 
 Other Notes:
 
-* Last time I used them, BWTA ground distance and pathfinding method are virtually guaranteed to crash in some spots on a map, so it may be necessary to switch to BWEM. Air distance may suffice in most cases, but most likely not on island maps where this feature may be desired. 
+* Last time I used them, BWTA ground distance and pathfinding method are virtually guaranteed to crash in some spots on a map, so it may be necessary to switch to BWEM. 
+
+* If the map is not an island map, a quick-and-dirty heuristic of using air distance may suffice. 
 
 * The unit should probably cache its prior decision regarding this (at least for some time) and not re-calculate this every frame, unless some emergency occurs. The calculation may be costly. 
 
