@@ -26,7 +26,7 @@ Other Notes:
 
 We may need to build a Nydus network to connect all the bases, perhaps on an island map. Network evolution methods that come to mind are:
 
-* Centralized Network Hub
+* Centralized Hub Evolution
 
 Select one base, with the macro hatcheries, where we place all the Nydus Canals, which leads to every other base. 
 
@@ -34,7 +34,7 @@ Pros: Guaranteed 2-edge path to everywhere. Defensible. Relatively easy to code.
 
 Cons: Lose everything if network hub dies. May run out of room if map is huge, and chosen base is too small. High traffic through the one base. No guarantee of making back costs in short term. 
 
-* Linear/Circular Network
+* Linear/Circular Evolution
 
 For a Linear network, a node can only form 1 connection to another node which is not yet connected to anything else. A circular network can then be formed by connecting the two ends, if the network is getting really long (arguably, 5+ nodes). 
 
@@ -42,7 +42,7 @@ Pros: Compatible with Cost-Saving method. Relatively low cost. Will not lose ent
 
 Cons: An extremely large circular network (60+ nodes) may have intolerable travel times between opposite nodes, but in realistic cases we would only expect 3-8 nodes. 
 
-* Cost-Saving Network Evolution
+* Cost-Saving Evolution
 
 Construct a Nydus only when and where we decide we need it. For example, if we can make up the cost by transferring workers - typically, from a base that is about to mine out to a new base. It can also be from the primary macro hive cluster to a new base, enabling the macro hatcheries to produce immediate drones for the new base. 
 
