@@ -1,4 +1,4 @@
-Here I write my notes on designing Nydus Canal. It's been on my mind. It's decidedly relatively low priority, as there are more urgent problems to solve, but the design is here. 
+Nydus Canal usage is decidedly relatively low priority, as there are more urgent problems to solve, but I had some thoughts worth writing down. This covers the full high-level design. 
 
 **Pathfinding, and Deciding Whether to Use the Canal**
 
