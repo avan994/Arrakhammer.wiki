@@ -9,6 +9,9 @@ In the longer term, the AI will have to move onto adaptive macro planning. In th
 * It tends to make unnecessary tech switches still, when it cannot afford them, and when current technologies may suffice. In particular it may attempt to make both defilers and ultralisks at the same time, when perhaps it needs a stronger lurker army for the current threat. This may be acceptable in some cases, but not when it's under siege. 
 * If corsairs arrive before a build has finished, the bot will not necessarily create spore colonies or attempt to make hydralisks. 
 * It does not account for the time it takes to mine out the empty mineral field on Destination. Technically, it should mineral walk the drone through the field, however. 
+* Creep colonies are still produced too early against detected threats, crippling the economy. The timing for creep colonies can be pushed back further, with proper analysis. 
+* Against some rushes, simcity macro hatchery placement will be preferred over getting a third base.
+* Gasless start 3-Hatch zergling, with improved zergling micro, will be a good idea to add to ZvP builds. 
 
 **Adaptive Macro Planning**
 
