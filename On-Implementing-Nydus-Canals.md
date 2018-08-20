@@ -36,7 +36,7 @@ Cons: Lose everything if network hub dies. May run out of room if map is huge, a
 
 For a Linear network, a node can only form 1 connection to another node which is not yet connected to anything else. A circular network can then be formed by connecting the two ends, if the network is getting really long (arguably, 5+ nodes). 
 
-Pros: Compatible with Cost-Saving method. Relatively low cost. Will not lose entire network if any single important base dies. 
+Pros: Compatible with Cost-Saving method. Relatively low cost. Will not lose entire network if any single important base dies. Easy to pathfind through. 
 
 Cons: An extremely large circular network (60+ nodes) may have intolerable travel times between opposite nodes, but in realistic cases we would only expect 3-8 nodes. 
 
