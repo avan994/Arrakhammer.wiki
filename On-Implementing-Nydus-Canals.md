@@ -24,7 +24,7 @@ Other Notes:
 
 **Network Types**
 
-We may need to build a Nydus network to connect all the bases, perhaps on an island map. Network evolution methods that come to mind are:
+It is necessary to decide on a policy to evolve the network, perhaps with ensuring connectivity in mind. Network evolution methods that come to mind are:
 
 * Centralized Hub Evolution
 
