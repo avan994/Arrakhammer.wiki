@@ -4,7 +4,7 @@ Here I write my notes on designing Nydus Canal. It's been on my mind. It's decid
 
 In the eventual Future Zerg World, the unit will have three distinct options: follow a ground path, hop into an overlord, or visit a Nydus Canal. 
 
-If its only goal is to get to the location as fast as possible, it will have to compare the three methods. If, however, the tactical analyzer wanted it to collide with its enemy head-on by specifically taking only the ground path, then the analyzer will have to say so.
+If its only goal is to get to the location as fast as possible, it will have to compare the three methods. If, however, the tactical analyzer wanted it to collide with its enemy head-on by specifically taking only the ground path, then the analyzer will have to specify that. 
 
 For relative robustness, one should estimate the time each method takes with the ground path distances. Then, note the time it takes to reach a canal, travel through the network, and then reach the point from the other side of the network. 
 
