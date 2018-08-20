@@ -8,9 +8,9 @@ If its only goal is to get to the location as fast as possible, it will have to 
 
 For relative robustness, one should estimate the time each method takes with the ground path distances. Then, note the time it takes to reach a canal, travel through the network, and then reach the point from the other side of the network. 
 
-Does it have to do so for every possible canal exit? For arbitrary, disconnected networks, if we are concerned about robustness, most likely yes, as there'd be no guarantee the unit could reach the best canal. But for a fully connected "centralized" or "circular" network (described further below), assuming negligible in-network travel time, it shouldn't. A "region" can be mapped to the closest canal, and a target location can identify its containing region. Then the unit simply needs to get to the nearest canal and cycle through to the other end. 
+Does it have to do so for every possible canal exit? For arbitrary networks, if we are concerned about optimal solutions, yes But for a fully connected "centralized" or "circular" network (described further below), assuming negligible in-network travel time, it shouldn't. A "region" can be mapped to the closest canal, and a target location can identify its containing region. Then the unit simply needs to get to the nearest canal and follow the network. 
 
-The network time is indeed largely irrelevant (compared to travel time) for small networks and small traffic, but one can factor in the network time (described below) if necessary. Depending on how arbitrary, complex, and large the Nydus Network structure is, one may have to write a separate pathfinding algorithm for it.
+The network time is largely irrelevant (compared to travel time) for typical cases of small networks and small traffic -- I note why this will be the typical case further below. 
 
 Other Notes:
 
@@ -52,12 +52,10 @@ The Cost-Saving network is mostly compatible with being transformed into a Linea
 
 **Nydus Priority Queue and Network Time**
 
-While in most cases it's unlikely that the Nydus canal will be flooded, it may be possible if a large number of zerglings, or an entire late-game army, are trying to get through the network. In such a case, we want the most important units to go through first, and the zerglings to wait (sorry, zerglings). 
+Only one unit can go through a Nydus at a time, with a minimum delay between units. While in most cases it's unlikely that the Nydus will be flooded, it's possible. In such a case, we want the most important units to go through first, and the zerglings to wait (sorry, zerglings). 
 
 Thus, we could set up a priority queue, if it turns out the Nydus is surrounded by units. Units that are not about to enter the canal may need to move aside for large units like ultralisks and lurkers. One may also opt to prefer healthy ultralisks over damaged ones. 
 
-If the network time is a concern, to calculate the whole network time, we would have to account for the queue size at each node the unit would need to go through, and add about a second for every canal it has to travel through. The good news, however, is that for realistic situations, the time to travel through the network shouldn't matter, as the ground path time dominates the time value for reasonable cases. Travel to even an immediate, adjacent base typically takes 10-30 seconds for the average unit, and even with an 8-node long linear network and 15 units, it would only take about 8+15 seconds for the full group to travel all 8 nodes. 
+If the network time is a concern, to calculate the whole network time, we would have to account for the queue size at each node the unit would need to go through, and add about a second for every canal it has to travel through. The good news, however, is that for realistic situations, the time to travel through the network shouldn't matter, as the ground path time dominates the time value for reasonable cases. Travel to even an immediate, adjacent base typically takes 10-30 seconds for the average unit, whereas an 8-node network takes about 8 seconds to travel. 
 
-The queue time could get ridiculous with large numbers of zerglings, in some cases. However, in the typical case, since traveling long distances tends to devolve into a conga line (partially thanks to unavoidable chokepoints), the units will likely arrive at the Nydus Canal one by one, and so the queue will most likely not fill up. 
-
-Though, it is a concern whether we should ban extremely large zergling squads from using the Nydus Network. 
+The queue time, on the other hand, could get ridiculous with large numbers of units, particularly zerglings. However, in the typical case, since traveling long distances tends to devolve into a conga line (partially thanks to unavoidable chokepoints), the units will likely arrive at the Nydus Canal one by one. The queue delay factor is decreased until the units start piling on the canal. If there are alternative paths, and the decision is close, then one may impose a limit on how many units may enter the canal at a time, perhaps about 30 units.
