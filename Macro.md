@@ -2,7 +2,7 @@ Here I write my thoughts on possible macro improvements.
 
 **Current Known Macro Problems**
 
-In the longer term, the AI will have to move onto adaptive macro planning. In the meantime, here I will note down known flaws in Arrakhammer's current macro behavior (the Steamhammer family may or may not share the same traits). 
+In the longer term, the AI will have to move onto adaptive macro planning. In the meantime, here I will note down known flaws in Arrakhammer's current macro behavior (the Steamhammer family may share some). 
 
 * If it is on one or two bases, it often does not expand, even if it sees that the enemy is expanding. This is a major issue in random, and for follow-up after a rush build. It can get stuck producing zerglings off 1-hatchery, which is clearly a dead-end. 
 * Following a build, if it is under siege, it is under a constant state of alert, during which it will produce no extra drones. No issues are encountered if it does not detect a threat.
