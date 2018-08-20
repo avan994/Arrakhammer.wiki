@@ -12,6 +12,7 @@ In the longer term, the AI will have to move onto adaptive macro planning. In th
 * Creep colonies are still produced too early against detected threats, crippling the economy. The timing for creep colonies can be pushed back further, with proper analysis. 
 * Against some rushes, simcity macro hatchery placement will be preferred over getting a third base.
 * Gasless start 3-Hatch zergling, with improved zergling micro, will be a good idea to add to ZvP builds. 
+* It does not go greedy enough after seeing a 2-base Protoss strategy. 
 
 **Adaptive Macro Planning**
 
