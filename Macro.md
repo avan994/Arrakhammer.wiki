@@ -6,7 +6,7 @@ It proves relatively easy for a human, through trial and error, to optimize a bu
 
 The primary challenge is, however, that constraints must be dynamically determined from a high-level analysis of scouting, known info, and opponent modeling. If plausible constraints can be defined, then the bot can easily generate sample builds in an attempt to satisfy them. 
 
-Machine learning may prove to be useful here for determining constraints, if inputs and outputs can be appropriately defined for machine learning, and sufficient computing power and data are provided. I imagine, with current algorithms that I know of, the necessary computing power/data would be too large due to the space that it would need to explore. Possible constraint definitions may include the following:
+Machine learning may prove to be useful here for determining constraints. I imagine, though, that the necessary computing power/data would be too large due to the space that it would need to explore, at least for my computer. Possible constraint definitions may include the following:
 
 1. Economic: Number of hatcheries/harvesting drones by a given time. Note that with infinite minerals, one would normally build as many hatcheries as possible, disregarding drone count. A typical constraint might simply be "acquire as many active drones/hatcheries as possible by a given time."
 
@@ -20,7 +20,7 @@ Once constraints are defined, the bot can algorithmically determine the requirem
 
 Low saturation has, in practice, been found as good for my zerg bot, but mineral locking has also had minimal benefits at low saturation. I noticed it was not yet investigated whether queue mining is effective at low saturation. I hypothesize that one could reach near-optimal saturation with as few as 3 workers per 2 mineral patches with queue mining. 
 
-I have implemented a queue-like version that does not include a queue. After some consideration, I determined that for robustness in the case of mineral fields at unusual (small or large) distances away from a base, a priority queue system, combined with a time slot allocation computation, and a dynamically computed max worker per field limit, would be required. Nonetheless, I think I will proceed with testing my implementation for now. 
+I have implemented a fast and dirty queue-like version that does not include a queue. After some consideration, I determined that for robustness in the case of mineral fields at unusual (small or large) distances away from a base, a priority queue system, combined with a time slot allocation computation, and a dynamically computed max worker per field limit, would be required. Nonetheless, I think I will proceed with testing my implementation for now. 
 
 **Reducing Worker Transfers**
 
