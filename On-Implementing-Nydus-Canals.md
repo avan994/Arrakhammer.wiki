@@ -28,9 +28,9 @@ We may need to build a Nydus network to connect all the bases, perhaps on an isl
 
 Select one base, with the macro hatcheries, where we place all the Nydus Canals, which leads to every other base. 
 
-Pros: Guaranteed 2-step network to everywhere. Defensible. Relatively easy to code. Easy to pathfind through the network. 
+Pros: Guaranteed 2-edge path to everywhere. Defensible. Relatively easy to code. Easy to pathfind through. 
 
-Cons: Lose everything if network hub dies. Hub may be too far away from units on-the-field. May run out of room if map is huge, and chosen base is too small. There will be high traffic through the one base. No guarantee of making back costs. 
+Cons: Lose everything if network hub dies. May run out of room if map is huge, and chosen base is too small. High traffic through the one base. No guarantee of making back costs in short term. 
 
 * Linear/Circular Network
 
