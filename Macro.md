@@ -4,11 +4,11 @@ Here I write my thoughts on possible macro improvements.
 
 In the longer term, the AI will have to move onto adaptive macro planning. In the meantime, here I will note down known flaws in Arrakhammer's current macro behavior (the Steamhammer family may or may not share the same traits). 
 
--If it is on one or two bases, it often does not expand, even if it sees that the enemy is expanding. This is a major issue in random, and for follow-up after a rush build. It can get stuck producing zerglings off 1-hatchery, which is clearly a dead-end. 
--Following a build, if it is under siege, it is under a constant state of alert, during which it will produce no extra drones. No issues are encountered if it does not detect a threat.
--It tends to make unnecessary tech switches still, when it cannot afford them, and when current technologies may suffice. In particular it may attempt to make both defilers and ultralisks at the same time. This may be acceptable in some cases, but not when it's under siege. 
--If corsairs arrive before a build has finished, the bot will not necessarily create spore colonies or attempt to make hydralisks. 
--It does not account for the time it takes to mine out the empty mineral field on Destination. Technically, it should mineral walk the drone through the field, however. 
+* If it is on one or two bases, it often does not expand, even if it sees that the enemy is expanding. This is a major issue in random, and for follow-up after a rush build. It can get stuck producing zerglings off 1-hatchery, which is clearly a dead-end. 
+* Following a build, if it is under siege, it is under a constant state of alert, during which it will produce no extra drones. No issues are encountered if it does not detect a threat.
+* It tends to make unnecessary tech switches still, when it cannot afford them, and when current technologies may suffice. In particular it may attempt to make both defilers and ultralisks at the same time. This may be acceptable in some cases, but not when it's under siege. 
+* If corsairs arrive before a build has finished, the bot will not necessarily create spore colonies or attempt to make hydralisks. 
+* It does not account for the time it takes to mine out the empty mineral field on Destination. Technically, it should mineral walk the drone through the field, however. 
 
 **Adaptive Macro Planning**
 
