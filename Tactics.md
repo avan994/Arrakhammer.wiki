@@ -28,6 +28,8 @@ Estimation of Important Uncertainties
 
 If a force is already behind the enemy force, and it is implausible to directly engage the enemy, then it can prevent enemy units from further reinforcing their friends ahead. This is best achieved by a zergling or mutalisk group roaming the map. Prime and high-priority targets are stray marines, siege tanks, zealots, and dragoons. This is extremely important for Zerg to learn in the early game, as enemy Terran/Protoss deathballs can get out of hand.
 
+Interception is extremely important for sniping the siege tanks that Terrans require to siege a sunken colony line in typical early game pushes. 
+
 Conceptually, it is somewhat similar to flanking, as described below.
 
 **Flanking**
