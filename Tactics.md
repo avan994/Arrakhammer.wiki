@@ -33,7 +33,7 @@ Conceptually, it is somewhat similar to flanking, as described below.
 
 **Commander**
 
-A short list of the priorities that a Commander (as described above) may have to consider when allocating a given unit to a task:
+A list of the priorities that a Commander (as described above) may have to consider when allocating a given unit to a task:
 
 Recon
 * Find Hidden Enemy Expansion
@@ -42,16 +42,19 @@ Recon
 * Direct Attack
 * Self Defense
 * Escape/Hide
+
 Defense
 * Direct Attack
 * Ambushes
 * Flanking
 * Stall
 * Escort (builder drone to expansion, defiler to army, overlords for detection)
+
 Attack Enemy Base
 * Base Trades
 * Drop Attacks
 * Runbies
+
 Attack Enemy Army
 * Direct Attack
 * Flanking
