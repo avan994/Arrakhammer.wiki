@@ -2,7 +2,7 @@ Nydus Canal usage is decidedly relatively low priority, as there are more urgent
 
 **Pathfinding, and Deciding Whether to Use the Canal**
 
-In the eventual Future Zerg World, the unit will have three distinct options: follow a ground path, hop into an overlord, or visit a Nydus Canal. 
+In the eventual Future Zerg World, the unit will have three distinct options: follow a ground path, hop into an overlord, or visit a Nydus Canal (possibly by means of overlord transport). 
 
 If its only goal is to get to the location as fast as possible, it will have to compare the three methods. If, however, the tactical analyzer wanted it to collide with its enemy head-on by specifically taking only the ground path, then the analyzer will have to specify that. 
 
@@ -14,9 +14,9 @@ The network time is largely irrelevant (compared to travel time) for typical cas
 
 Other Notes:
 
-* Last time I used them, BWTA ground distance and pathfinding method are virtually guaranteed to crash in some spots on a map, so it may be necessary to switch to BWEM. 
+* Last time I used them, BWTA ground distance and pathfinding method were virtually guaranteed to crash in some frequently traveled spots on the map, so it may be necessary to switch to BWEM. 
 
-* If the map is not an island map, a quick-and-dirty heuristic of using air distance may suffice. 
+* If the map is not an island map or a labyrinth, a quick-and-dirty heuristic of using air distance (instead of ground distance) may suffice. 
 
 * The unit should probably cache its prior decision regarding this (at least for some time) and not re-calculate this every frame, unless some emergency occurs. The calculation may be costly. 
 
@@ -33,6 +33,12 @@ Select one base, with the macro hatcheries, where we place all the Nydus Canals,
 Pros: Guaranteed 2-edge path to everywhere. Defensible. Relatively easy to code. Easy to pathfind through. 
 
 Cons: Lose everything if network hub dies. May run out of room if map is huge, and chosen base is too small. High traffic through the one base. No guarantee of making back costs in short term. 
+
+* Centralized Hub Evolution that allows 3 Nydus along 1 branch
+
+Pros: Lose less if network hub dies. Guaranteed up-to-4-edge path to any node. Mostly defensible. Easy to pathfind through. Compatible with cost-saving evolution.
+
+Cons: Difficult to code.
 
 * Linear/Circular Evolution
 
@@ -54,9 +60,9 @@ The Cost-Saving network is mostly compatible with being transformed into a Linea
 
 * The One Nydus
 
-We build only one Nydus. Arguably, the most important one is one that goes from the natural to any one base that's on the opposite corner of the map.
+We build only one Nydus. Arguably, the most important one is one that goes from the Zerg natural to any one base that's on an opposite corner of the map.
 
-Pros: Good for testing purposes.
+Pros: Good for testing.
 
 Cons: Only one Nydus. 
 
