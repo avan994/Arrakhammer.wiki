@@ -76,6 +76,6 @@ If the network time is a concern, to calculate the whole network time, we would 
 
 The queue time, on the other hand, could get ridiculous with large numbers of units, particularly zerglings. However, in the typical case, since traveling long distances tends to devolve into a conga line (partially thanks to unavoidable chokepoints), the units will likely arrive at the Nydus Canal one by one. The queue delay factor is decreased until the units start piling on the canal. If there are alternative paths, and the decision is close, then one may impose a limit on how many units may enter the canal at a time, perhaps about 30 units.
 
-** Placing Nydus Canals **
+**Placing Nydus Canals**
 
 Defensive concerns aside, Nydus Canals should be placed towards the direction traffic is expected to come from, and exit through. Nydus Canals in the same base should be right next to each other, as we want to maintain negligible through-network travel time. 
