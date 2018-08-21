@@ -42,6 +42,6 @@ Worker transfers are typically dangerous, and also costly, as the time it takes 
 
 For this reason, totally mining out a base is also bad economically, as it forces all of the workers to be transferred in order to restore productivity. Workers should therefore be transferred in advance of totally mining out, until an acceptable time-until-mineout minimum is reached. Additionally, in the bot, I have already instilled a preference for building drones at low-saturation bases before high-saturation bases, as larva can be allocated to either drones or army. 
 
-**Cost Efficient Nydus Canals**
+**Cost Efficient [Nydus Canals](https://github.com/avan994/Arrakhammer/wiki/On-Implementing-Nydus-Canals)**
 
 For any zerg that possesses hivetech, the transfer of at least 6 drones through a "unique" Nydus canal, from nearly mined-out bases to new bases (at least 20 seconds away, which covers ALL typical cases), is "practically guaranteed" to save minerals. Thus, if a base with over 7 "transfer-recommended" workers is about to mine-out, then a Nydus canal should be built well in advance. Likewise, if a macro base has larva to spare for drones, one can also build a Nydus canal there, to reduce travel times for newborn drones. 
