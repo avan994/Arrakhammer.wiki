@@ -31,6 +31,36 @@ Interception is extremely important for sniping the siege tanks that Terrans req
 
 Conceptually, it is somewhat similar to flanking, as described below.
 
+**Commander**
+
+A short list of the priorities that a Commander (as described above) may have to consider when allocating a given unit to a task:
+
+Recon
+* Find Hidden Enemy Expansion
+* Find Hidden Enemy Army
+* Check Enemy Base (Defenses, Tech)
+* Direct Attack
+* Self Defense
+* Escape/Hide
+Defense
+* Direct Attack
+* Ambushes
+* Flanking
+* Stall
+* Escort (builder drone to expansion, defiler to army, overlords for detection)
+Attack Enemy Base
+* Base Trades
+* Drop Attacks
+* Runbies
+Attack Enemy Army
+* Direct Attack
+* Flanking
+* Interception
+* Contains
+* Ambushes
+* Stall
+* Runbies
+
 **Flanking**
 
 The concept of flanking is necessary to efficient zerg play, and simple to a human -- send units around terrain, off the beaten path, to a location where they can hit, from behind, enemies that follow the beaten path. "Accidental" flanking occasionally occurs in current bots, but purposeful flanking has some advantages. To an AI, the required rule-based steps are the following:
