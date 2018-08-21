@@ -51,6 +51,8 @@ Defense
 * Escort (builder drone to expansion, defiler to army, overlords for detection)
 
 Attack Enemy Base
+* Attack Expansions vs. Main
+* Direct Attack
 * Base Trades
 * Drop Attacks
 * Runbies
