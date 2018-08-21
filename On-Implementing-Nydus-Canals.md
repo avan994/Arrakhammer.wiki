@@ -52,6 +52,14 @@ Cons: Bases mine out infrequently. Not guaranteed that the network will be conne
 
 The Cost-Saving network is mostly compatible with being transformed into a Linear network later in the game. 
 
+* The One Nydus
+
+We build only one Nydus. Arguably, the most important one is one that goes from the natural to any one base that's on the opposite corner of the map.
+
+Pros: Good for testing purposes.
+
+Cons: Only one Nydus. 
+
 **Nydus Priority Queue and Network Time**
 
 Only one unit can go through a Nydus at a time, with a minimum delay between units. While in most cases it's unlikely that the Nydus will be flooded, it's possible. In such a case, we want the most important units to go through first, and the zerglings to wait (sorry, zerglings). 
