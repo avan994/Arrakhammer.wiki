@@ -6,23 +6,22 @@ It is certainly of interest whether machine learning can be used to solve these 
 
 Many things could be termed as a tactical analyzer. In the context of the Steamhammer Zerg family, I imagine tactical analyzers may handle the following cases, and would input and output the following:
 
-Assignment of Target Locations to Clusters of Units
+Commander - Assignment of Target Locations to Clusters of Units
 * Inputs the current game state and prior knowledge
 * Estimates, or takes as input estimates of, important uncertainties
 * Outputs a target location, and task metadata, for every unit
 
 Currently this assignment is handled by the combat commander in Steamhammer, which in most cases targets the main enemy base(s) without exception. Clustering may occur naturally through similar assignments, though the tactical analyzer may decide to "group" units together for its decisions. If the programmer wishes, it may also choose to assign targets to existing clusters, which then delegate them to the units. 
 
-Assignment of Goals for Production
+Logistician - Assignment of Goals for Production
 * Inputs the current game state and prior knowledge
 * Estimates, or takes as input estimates of, important uncertainties
 * Outputs a set of high-level constraints/goals for [macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
 
-Estimation of Important Uncertainties
+Clairvoyant - Estimation of Important Uncertainties
 * Inputs the current game state and prior knowledge
 * Constructs, and updates, an opponent model
 * Outputs an estimate of uncertainties based on opponent model
-
 
 **Interception**
 
