@@ -75,3 +75,7 @@ Thus, we could set up a priority queue, if it turns out the Nydus is surrounded 
 If the network time is a concern, to calculate the whole network time, we would have to account for the queue size at each node the unit would need to go through, and add about a second for every canal it has to travel through. The good news, however, is that for realistic situations, the time to travel through the network shouldn't matter, as the ground path time dominates the time value for reasonable cases. Travel to even an immediate, adjacent base typically takes 10-30 seconds for the average unit, whereas an 8-node network takes about 8 seconds to travel. 
 
 The queue time, on the other hand, could get ridiculous with large numbers of units, particularly zerglings. However, in the typical case, since traveling long distances tends to devolve into a conga line (partially thanks to unavoidable chokepoints), the units will likely arrive at the Nydus Canal one by one. The queue delay factor is decreased until the units start piling on the canal. If there are alternative paths, and the decision is close, then one may impose a limit on how many units may enter the canal at a time, perhaps about 30 units.
+
+** Placing Nydus Canals **
+
+Defensive concerns aside, Nydus Canals should be placed towards the direction traffic is expected to come from, and exit through. Nydus Canals in the same base should be right next to each other, as we want to maintain negligible through-network travel time. 
