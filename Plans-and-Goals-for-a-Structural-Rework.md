@@ -29,20 +29,20 @@ Support:
 **Unit Rework**
 
 Support:
--Event-based unit commands
--Persistent state, even through squad/hierarchy changes
--Inter-unit communication
---Expected "burst damage" tracking between ALL units
---Same-priority target tiebreaking that encourages focus fire
---Caching and use of pathfinding/mobility results
+* Event-based unit commands
+* Persistent state, even through squad/hierarchy changes
+* Inter-unit communication
+* Expected "burst damage" tracking between ALL units
+* Same-priority target tiebreaking that encourages focus fire
+* Caching and use of pathfinding/mobility results
 
 Changes:
--All final unit orders should be issued by a Unit Manager, with "suggestions" from other modules
--A general simplification of the code, with fewer unit managers
--Sunken targeting code should be reworked to use the new expected burst damage tracking state
+* All final unit orders should be issued by a Unit Manager, with "suggestions" from other modules
+* A general simplification of the code, with fewer unit managers
+* Sunken targeting code should be reworked to use the new expected burst damage tracking state
 
 Possibly Also Add:
--A record of issued actions in that frame. It may help to check if and when units are being issued multiple orders per frame, unnecessarily. With a record, one can also prioritize one action over the other, if there are conflicts. 
+* A record of issued actions in that frame. It may help to check if and when units are being issued multiple orders per frame, unnecessarily. With a record, one can also prioritize one action over the other, if there are conflicts. 
 
 **Map Analysis Tools into an API**
 
