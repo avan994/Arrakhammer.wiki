@@ -29,6 +29,7 @@ Support:
 **Unit Rework**
 
 Support:
+* All-unit and specific-unit code
 * Event-based unit commands
 * Persistent state, even through squad/hierarchy changes
 * Inter-unit communication
