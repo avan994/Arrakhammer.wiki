@@ -13,12 +13,6 @@ General Design Principles
 Style Changes
 -Use the BWAPI Namespace where appropriate
 
-Connections Diagram
-                           
-Commander -> Squad -> Unit
-
-Cluster -> Unit
-
 **Squad Rework**
 
 Support:
@@ -51,3 +45,9 @@ Possibly Also Add:
 **Map Analysis Tools into an API**
 
 Currently the bot uses BWTA-specific methods in several locations, which would have to be hunted down for an update to a new library. Ideally, a design should make it so that replacement of map analysis libraries is as simple as copying in the library and changing the class.  
+
+Connections Diagram (Incomplete)
+                           
+Commander -> Squad -> Unit
+
+Cluster -> Unit
