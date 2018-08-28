@@ -13,10 +13,11 @@ General Design Principles
 Style Changes
 -Use the BWAPI Namespace where appropriate
 
-Command Hierarchy
+Connections Diagram
                            
-* Commander --> Captain (Squad) --> Unit
-*                       Cluster -->
+Commander -> Squad -> Unit
+
+Cluster -> Unit
 
 **Squad Rework**
 
