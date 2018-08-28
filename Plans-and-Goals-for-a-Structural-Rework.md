@@ -1,14 +1,14 @@
 I have been pondering a full rework of the code structure for a while -- for starters, to support multiple independent squads, and clustered units. Jay Scott has, for similar reasons, started a rework for Steamhammer's as well. That said, I get the feeling we will diverge on key design points -- but first, I must figure out for myself what I want out of a rework, before I labor to change it. Here I write those thoughts. These are not final.
 
 General Design Principles
-1. 1. Design "key" modules to be replaceable with a learning AI module
-1. 2. Provide interchangeable, but powerful, methods
-1. 3. Support persistent state creation and maintenance
-1. 4. Support persistent caching and reuse of calculations from previous frames
-1. 5. Implement framework for an event-based handling system
-1. 6. Condense unnecessary layers of abstraction and redundant modules
-1. 7. Write multithreading-compatible unit control code
-1. 8. Reduce entangled web of connections to well-defined, minimal connections (between modules)
+1. Provide interchangeable, but powerful, methods
+1. Support persistent state creation and maintenance
+1. Support persistent caching and reuse of calculations from previous frames
+1. Implement framework for an event-based handling system
+1. Condense unnecessary layers of abstraction and redundant modules
+1. Write multithreading-compatible unit control code
+1. Reduce entangled web of connections to well-defined, minimal connections (between modules)
+1. Design "key" modules to be replaceable with a learning AI module
 
 Style Changes
 -Use the BWAPI Namespace where appropriate
