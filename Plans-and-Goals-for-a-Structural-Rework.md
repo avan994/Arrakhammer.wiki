@@ -8,10 +8,13 @@ General Design Principles
 * Write multithreading-compatible unit control code
 * Condense unnecessary layers of abstraction and redundant modules
 * Reduce entangled web of connections to well-defined, minimal connections (between modules)
-* Design "key" modules to be replaceable with a learning AI module
 
-Style Changes
--Use the BWAPI Namespace where appropriate
+Small Style Changes
+* Use BWAPI Namespaces
+* Change some modules to classes instead of namespaces
+
+Ideally
+* Design "key" modules to be replaceable with a learning AI module
 
 **Squad Rework**
 
@@ -19,8 +22,7 @@ Support:
 * Dynamic clustering for combat simulation purposes
 * -Large clusters, extending at least as large as a surround, for large combat sim analysis, if it proves necessary
 * -Subclusters, with localized combat sim analysis
-* Localized orders from the tactical analyzer
-* Dynamic unit-to-squad allocation
+* Dynamic, event-based, unit-to-squad allocation when tactical needs change
 * -"Squads" may have units far apart, but "Clusters" may not. 
 
 
@@ -28,14 +30,14 @@ Support:
 
 Support:
 -Event-based unit commands
---Maintain the stuck counter on each unit instead. 
+-Persistent state, even through squad/hierarchy changes
 -Inter-unit communication
 --Expected "burst damage" tracking between ALL units
 --Same-priority target tiebreaking that encourages focus fire
 --Caching and use of pathfinding/mobility results
 
 Changes:
--All final unit orders should be issued by a Unit Manager
+-All final unit orders should be issued by a Unit Manager, with "suggestions" from other modules
 -A general simplification of the code, with fewer unit managers
 -Sunken targeting code should be reworked to use the new expected burst damage tracking state
 
@@ -46,8 +48,16 @@ Possibly Also Add:
 
 Currently the bot uses BWTA-specific methods in several locations, which would have to be hunted down for an update to a new library. Ideally, a design should make it so that replacement of map analysis libraries is as simple as copying in the library and changing the class.  
 
-Connections Diagram (Incomplete)
-                           
+**Connections Diagram (Incomplete)**
+
+Info Analyzer -> ?
+
+Commander <-> Building Placer <-> Unit (On-death communication)
+
+Commander <-> Production Buildings (On-death communication)
+        
 Commander -> Squad -> Unit
 
 Cluster -> Unit
+
+Pathfinding <-> Unit
