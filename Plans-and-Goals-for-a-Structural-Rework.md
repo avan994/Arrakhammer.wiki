@@ -19,6 +19,7 @@ Ideally
 **Squad Rework**
 
 Support:
+* Tracking of task completion, and reporting of task failure to commander
 * Dynamic clustering for combat simulation purposes
 * -Large clusters, extending at least as large as a surround, for large combat sim analysis, if it proves necessary
 * -Subclusters, with localized combat sim analysis
@@ -29,6 +30,7 @@ Support:
 **Unit Rework**
 
 Support:
+* Reporting of mission failure to higher level modules
 * All-unit and specific-unit code
 * Event-based unit commands
 * Persistent state, even through squad/hierarchy changes
@@ -55,13 +57,13 @@ Info Analyzer <-> Commander
 
 Map Analysis <-> Commander
 
-Commander <-> Building Placer <-> Unit (On-death communication)
+Commander <-> Building Placer <-> Unit (On-failure leftwards communication)
 
 Map Analysis <-> Building Placer
 
-Commander <-> Production Buildings (On-death communication)
+Commander <-> Production Buildings (On-failure leftwards communication)
         
-Commander -> Squad -> Unit
+Commander <-> Squad <-> Unit (On-failure leftwards communication)
 
 Cluster -> Unit
 
