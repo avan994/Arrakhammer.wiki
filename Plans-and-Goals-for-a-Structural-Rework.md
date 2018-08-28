@@ -17,9 +17,9 @@ Command Hierarchy
 
 Per-module responsibilities should be noted in the Tactics page. 
 
-Commander --> Orders (per-captain) --> Captain (Squad) --> Orders (per-unit)
-
-Cluster --> Order & Unit
+*                                    v---|
+* Commander --> Captain (Squad) --> Unit -
+*                       Cluster -----^
 
 **Squad Rework**
 
