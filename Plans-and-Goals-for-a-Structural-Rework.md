@@ -14,12 +14,9 @@ Style Changes
 -Use the BWAPI Namespace where appropriate
 
 Command Hierarchy
-
-Per-module responsibilities should be noted in the Tactics page. 
-
-*                                    v---|
-* Commander --> Captain (Squad) --> Unit -
-*                       Cluster -----^
+                           
+* Commander --> Captain (Squad) --> Unit
+*                       Cluster -->
 
 **Squad Rework**
 
