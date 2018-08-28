@@ -38,7 +38,7 @@ Support:
 * Caching and use of pathfinding/mobility results
 
 Changes:
-* All final unit orders should be issued by a Unit Manager, with "suggestions" from other modules
+* Final unit orders should be issued by a Unit Manager, with "suggestions" from other modules, after all "suggestions" are collected for a given unit
 * A general simplification of the code, with fewer unit managers
 * Sunken targeting code should be reworked to use the new expected burst damage tracking state
 
@@ -51,9 +51,13 @@ Currently the bot uses BWTA-specific methods in several locations, which would h
 
 **Connections Diagram (Incomplete)**
 
-Info Analyzer -> ?
+Info Analyzer <-> Commander
+
+Map Analysis <-> Commander
 
 Commander <-> Building Placer <-> Unit (On-death communication)
+
+Map Analysis <-> Building Placer
 
 Commander <-> Production Buildings (On-death communication)
         
@@ -61,4 +65,4 @@ Commander -> Squad -> Unit
 
 Cluster -> Unit
 
-Pathfinding <-> Unit
+Map Analysis, Pathfinding <-> Unit
