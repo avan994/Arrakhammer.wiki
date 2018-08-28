@@ -37,6 +37,8 @@ See the old changelog for in-depth details about pre-Github changes. See the To-
 
 News Log:
 
+8/28/2018: Currently just writing out plans for a major structural rework, with the purpose of streamlining upcoming changes and making future improvements easier. I want to flesh it out some more before I change any code. 
+
 8/8/2018: This Wiki now includes an old pre-Github changelog and an old "to-do" list, from before I took a break from the project in late 2017. Development will resume eventually when I find the time to finish setting up programs and confirm the bot still works. 
 
 
