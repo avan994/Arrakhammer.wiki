@@ -24,12 +24,12 @@ Cluster --> Order & Unit
 **Squad Rework**
 
 Support:
-* -Dynamic clustering for combat simulation purposes
-* * --Large clusters, extending at least as large as a surround, for large combat sim analysis, if it proves necessary
-* * --Subclusters, with localized combat sim analysis
-* -Localized orders from the tactical analyzer
-* -Dynamic unit-to-squad allocation
-* * --"Squads" may have units far apart, but "Clusters" may not. 
+* Dynamic clustering for combat simulation purposes
+* -Large clusters, extending at least as large as a surround, for large combat sim analysis, if it proves necessary
+* -Subclusters, with localized combat sim analysis
+* Localized orders from the tactical analyzer
+* Dynamic unit-to-squad allocation
+* -"Squads" may have units far apart, but "Clusters" may not. 
 
 
 **Unit Rework**
