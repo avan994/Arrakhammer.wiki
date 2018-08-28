@@ -1,4 +1,4 @@
-I have been pondering a full rework of the code structure for a while -- for starters, to support multiple independent squads, and clustered units. Jay Scott has, for similar reasons, started a rework for Steamhammer's as well. That said, I get the feeling we will diverge on key design points -- but first, I must figure out for myself what I want out of a rework, before I labor to change it. Here I write those thoughts. These are not final.
+I have been pondering a full rework of the code structure for a while -- for starters, to support multiple independent squads, and clustered units. Jay Scott has, for similar reasons, started a rework for Steamhammer's as well. That said, I get the feeling we will diverge on key design points, so I think it will best to start on my own -- but first, I must figure out for myself what I want out of a rework, before I labor to change it. Here I write those thoughts. These are not final.
 
 General Design Principles
 * Provide interchangeable, but powerful, methods
