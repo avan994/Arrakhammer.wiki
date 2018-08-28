@@ -5,7 +5,7 @@ For Setup: Please refer to Steamhammer and/or UAB documentation.
 http://satirist.org/ai/starcraft/steamhammer/ 
 https://github.com/davechurchill/ualbertabot/wiki/Installation-Instructions 
 
-Thoughts & Plans
+Thoughts
 * [Tactics](https://github.com/avan994/Arrakhammer/wiki/Tactics)
 * [Macro](https://github.com/avan994/Arrakhammer/wiki/Macro)
 * [Unit Control](https://github.com/avan994/Arrakhammer/wiki/Unit-Control)
