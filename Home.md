@@ -20,18 +20,20 @@ Bot Description
 
 Zerg macro-oriented bot based on Steamhammer 1.2.2. 
 
-Since Steamhammer 1.2.2., notable new bot features include:
+Compared to Steamhammer 1.2.2., notable new bot features include:
 
-* Queens and infested terrans
+* Queens, guardians, devourers, lurkers, defilers and infested terrans
 * Zergling runbies
 * Scarab/storm dodging
+* Strategically delayed sunken colony morphing
 * Kiting based on potential fields
-* Guardian & Devourer & Defiler micro
 * Targeting AI for sunken colonies
 * Optimized lurker splash
-* Zergling surrounds
+* Small-scale zergling surrounds
+* Artosis pylon detection
+* Mineral locking and improved macro details
 
-See the old changelog for in-depth details about pre-Github changes. See the To-Do list page for logged, upcoming plans.
+See the old changelog for in-depth details about pre-Github changes. See other Wiki pages and the old To-Do list for plans and sketches.
 
 ---
 
@@ -40,6 +42,3 @@ News Log:
 8/28/2018: Currently just writing out plans for a major structural rework, with the purpose of streamlining upcoming changes and making future improvements easier. I want to flesh it out some more before I change any code. 
 
 8/8/2018: This Wiki now includes an old pre-Github changelog and an old "to-do" list, from before I took a break from the project in late 2017. Development will resume eventually when I find the time to finish setting up programs and confirm the bot still works. 
-
-
-
