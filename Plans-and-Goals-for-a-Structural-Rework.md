@@ -16,6 +16,7 @@ Style Changes
 Command Hierarchy
 
 Commander --> Orders (per-captain) --> Captain (Squad) --> Orders (per-unit)
+
 Cluster --> Order & Unit
 
 **Squad Rework**
