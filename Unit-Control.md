@@ -26,7 +26,7 @@ Note: There are indications that the encouragement of formation is something tha
 
 Suppose a long-range unit deathball has been formed. The goal for a lower-ranged army is maximization of surface area, which is accomplished by a large-scale pre-emptive surround, before starting the fight. Here we consider the radius units have to start this at, the optimal average separation distance between units to avoid collisions. 
 
-Now, a deathball roughly approximates the shape of a circle (otherwise, it's not a deathball, and most likely should be treated as a concave or line, where attacking a side is favorable). Let's say the deathball has radius R1>4. Against a Terran army, one wants to be no closer than range 12 to the deathball's edge, because it may have siege tanks -- so let's say the surround is formed R2>R1+12 radius away from the edge. 
+Now, a deathball roughly approximates the shape of a circle (otherwise, it's not a deathball, and most likely should be treated as a concave or line, where attacking a side is favorable). Let's say the deathball has radius R1>4. Against a Terran army, one wants to be no closer than range 12 to the deathball's edge, because it may have siege tanks -- so let's say the surround is formed R2>R1+12 radius away from the deathball's center. 
 
 To maximize surface area, one therefore wants to form roughly a circle around the deathball (which can be organically formed by finding the closest location R2 away from an enemy satisfying parameters). Additionally, we note that when the units charge in, the circle will contract, and adjacent units may collide. Collisions indicate inefficient use of surface area. To minimize collisions, then, the starting units need to be a certain distance apart. What is this distance?
 
