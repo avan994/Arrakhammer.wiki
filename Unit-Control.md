@@ -28,7 +28,7 @@ Suppose a deathball of long-ranged units has been formed. The goal for a lower-r
 
 Now, a deathball roughly approximates the shape of a circle (otherwise, it's not a deathball, and most likely should be treated as a line). Let's say the deathball has radius R1>4. Against a Terran army, one wants to be no closer than range 12 to the deathball's edge, because it may have siege tanks -- so let's say the surround is formed R2>R1+12 radius away from the deathball's center. This can be more organically formed by finding the closest location R2 away from any enemy.
 
-When the units charge in, the circle will contract, and adjacent units may collide. Collisions indicate inefficient use of surface area. To minimize collisions, then, the units need to be a certain distance apart before charging. 
+When the units charge in, the circle will contract, and adjacent units may collide. Collisions indicate inefficient use of surface area, and in Brood War, also completely stop blocked units in their tracks - truly the stuff of nightmares. To minimize collisions, then, the units need to be a certain distance apart before charging. 
 
 First, assume no units die charging in, all units are melee units, and that all units are of the same type. The circle will contract from radius R2 to R1, with relative circumferences 2πR2 and 2πR1. To have absolutely no collisions, there can be no more than k2πR1 units, equally spaced apart, for some constant k. The expected range of k is [1,2] depending on the average size of the units (2 being zerglings, and 1 being ultralisks).
 
