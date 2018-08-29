@@ -22,7 +22,21 @@ With a wall on one side, say left side, the central location must be slightly to
 
 Note: There are indications that the encouragement of formation is something that machine learning is already capable of doing, which may be interesting to consider. 
 
-**Surrounds**
+**Pre-emptive Large-Scale Surround**
+
+Suppose a long-range unit deathball has been formed. The goal for a lower-ranged army is maximization of surface area. Now, a deathball roughly approximates the shape of a circle (otherwise, it's not a deathball, and most likely should be treated as a concave or line, where attacking a side is favorable). Let's say the deathball has radius R1>4. Against a Terran army, one wants to be no closer than range 12 to the deathball's edge, because it may have siege tanks -- so let's say the surround is formed R2>R1+12 radius away from the edge. 
+
+To maximize surface area, one therefore wants to form roughly a circle around the deathball (which can be organically formed by finding the closest location R2 away from an enemy satisfying parameters). Additionally, we note that when the units charge in, the circle will contract, and adjacent units may collide. Collisions indicate inefficient use of surface area. To minimize collisions, then, the starting units need to be a certain distance apart. What is this distance?
+
+First, assume no units die charging in. The circle will contract from radius R2 to R1, with relative circumferences 2 \pi R2 and 2 \pi R1. In a manner of speaking, there can be no more than k 2 \pi R1 units on the outer circle, equally spaced apart, for some constant k. k is approximately 1,2, or 1/2, depending on the average size of the units.
+
+The spacing therefore can be determined from the extra space:
+
+\frac{ (2\pi)(R2-R1)} {k 2\pi R1} = \frac{R2-R1}{kR1}
+
+
+
+**Reactive Small-Scale Surrounds**
 
 Detect the unit that is the most behind. Send the closer units to the opposite side of the enemy relative to the most behind unit. End the surround when an appropriate termination condition is satisfied -- for example, perhaps a sufficient number of units have gotten in range. Locally, a single unit may be allowed to stop under the right conditions, so long as it does not impede fellow units. The surround will happen like water flowing through the cracks -- the only complication is the termination condition. 
 
