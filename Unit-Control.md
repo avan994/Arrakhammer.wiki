@@ -28,7 +28,7 @@ Suppose a long-range unit deathball has been formed. The goal for a lower-ranged
 
 To maximize surface area, one therefore wants to form roughly a circle around the deathball (which can be organically formed by finding the closest location R2 away from an enemy satisfying parameters). Additionally, we note that when the units charge in, the circle will contract, and adjacent units may collide. Collisions indicate inefficient use of surface area. To minimize collisions, then, the starting units need to be a certain distance apart. What is this distance?
 
-First, assume no units die charging in. The circle will contract from radius R2 to R1, with relative circumferences 2 \pi R2 and 2 \pi R1. In a manner of speaking, there can be no more than k $2 \pi R1$ units on the outer circle, equally spaced apart, for some constant k. k is approximately 1,2, or 1/2, depending on the average size of the units.
+First, assume no units die charging in. The circle will contract from radius R2 to R1, with relative circumferences 2 \pi R2 and 2 \pi R1. In a manner of speaking, there can be no more than k 2 π R1 units on the outer circle, equally spaced apart, for some constant k. k is approximately 1,2, or 1/2, depending on the average size of the units.
 
 The spacing therefore can be determined from the extra space:
 
