@@ -24,17 +24,31 @@ Note: There are indications that the encouragement of formation is something tha
 
 **Pre-emptive Large-Scale Surround**
 
-Suppose a long-range unit deathball has been formed. The goal for a lower-ranged army is maximization of surface area. Now, a deathball roughly approximates the shape of a circle (otherwise, it's not a deathball, and most likely should be treated as a concave or line, where attacking a side is favorable). Let's say the deathball has radius R1>4. Against a Terran army, one wants to be no closer than range 12 to the deathball's edge, because it may have siege tanks -- so let's say the surround is formed R2>R1+12 radius away from the edge. 
+Suppose a long-range unit deathball has been formed. The goal for a lower-ranged army is maximization of surface area, which is accomplished by a large-scale pre-emptive surround, before starting the fight. Here we consider the radius units have to start this at, the optimal average separation distance between units to avoid collisions. 
+
+Now, a deathball roughly approximates the shape of a circle (otherwise, it's not a deathball, and most likely should be treated as a concave or line, where attacking a side is favorable). Let's say the deathball has radius R1>4. Against a Terran army, one wants to be no closer than range 12 to the deathball's edge, because it may have siege tanks -- so let's say the surround is formed R2>R1+12 radius away from the edge. 
 
 To maximize surface area, one therefore wants to form roughly a circle around the deathball (which can be organically formed by finding the closest location R2 away from an enemy satisfying parameters). Additionally, we note that when the units charge in, the circle will contract, and adjacent units may collide. Collisions indicate inefficient use of surface area. To minimize collisions, then, the starting units need to be a certain distance apart. What is this distance?
 
-First, assume no units die charging in. The circle will contract from radius R2 to R1, with relative circumferences 2πR2 and 2πR1. There can be no more than k2πR1 units on the outer circle, equally spaced apart, for some constant k. The expected range of k is [1/2,2] depending on the average size of the units.
+First, assume no units die charging in. The circle will contract from radius R2 to R1, with relative circumferences 2πR2 and 2πR1. There can be no more than k2πR1 units on the outer circle, equally spaced apart, for some constant k. The expected range of k is [1,2] depending on the average size of the units (2 being zerglings, and 1 being, say, ultralisks).
 
 The spacing therefore can be determined from the extra space:
 
-(2π)(R2-R1) / (k2πR1) = \frac{R2-R1}{kR1}$
+(2π)(R2-R1) / (k2πR1) = (R2-R1)(kR1)
 
+Now, since some units will actually die charging in, so we want to underestimate this value most of the time. We can check a few possible values to see if variation would have any significance. Let's say R2-R1, the distance units will stay away from the deathball, will usually be 16. So we just want to vary k and R1:
 
+= (16)(kR1)
+
+A reasonably sized deathball may have 6<R1<10, and 1<k<2. kR1 is therefore bounded by 6-20. The result is then bounded by:
+
+16/20 < separationDistance < 16/6 
+
+0.8 < separationDistance < 2.6
+
+This suggests that having a separation distance of 1 tile is a reasonable underestimate to use for a large-scale surround. Having too much separation distance with a small force would be bad, however, as units would be fighting too-separate battles, so we'd want to set 3 as the "maximum" separation distance.
+
+At what point should we start trying to pack them tighter? Basically, it's fine as long as we have more than k2πR1 units, or the terrain is packed (in which case one should probably just find a better place to fight). For k=1 and R1=8, that is more than 50 units. 
 
 **Reactive Small-Scale Surrounds**
 
