@@ -46,9 +46,9 @@ A reasonably sized deathball may have 6<R1<10, and 1<k<2. kR1 is therefore bound
 
 0.8 < separationDistance < 2.6
 
-This suggests that having a separation distance of 1 tile is a reasonable underestimate to use for a large-scale surround. Having too much separation distance with a small force would be bad, however, as units would be fighting too-separate battles, so we'd want to set 3 as the "maximum" separation distance.
+This suggests that having a separation distance of 1 tile is a reasonable underestimate to use for a large-scale surround. Having too much separation distance with a small force would be bad, however, as units would be fighting too-separate battles, so we'd want to set 3 as the "maximum" separation distance. Additionally, units of very different range values, such as zerglings and hydralisks, may be allowed to be, and probably should be,  much closer together. 
 
-At what point should we start trying to pack them tighter? Basically, it's fine as long as we have more than k2πR1 units, or the terrain is packed (in which case one should probably just find a better place to fight). For k=1 and R1=8, that is more than 50 units. 
+There is also a point should we should start trying to pack them even tighter. Basically, it's fine as long as we have more than k2πR1 units, or the terrain is packed (in which case one should probably just find a better place to fight). For typical zerg units desiring surrounds (zerglings and hydralisks), we'd have k=2 and R1=8, so that would be more than 100 units. Fairly uncommon scenario. 
 
 **Reactive Small-Scale Surrounds**
 
