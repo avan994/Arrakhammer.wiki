@@ -30,7 +30,7 @@ Now, a deathball roughly approximates the shape of a circle (otherwise, it's not
 
 To maximize surface area, one therefore wants to form roughly a circle around the deathball (which can be organically formed by finding the closest location R2 away from an enemy satisfying parameters). Additionally, we note that when the units charge in, the circle will contract, and adjacent units may collide. Collisions indicate inefficient use of surface area. To minimize collisions, then, the starting units need to be a certain distance apart. What is this distance?
 
-First, assume no units die charging in. The circle will contract from radius R2 to R1, with relative circumferences 2πR2 and 2πR1. There can be no more than k2πR1 units on the outer circle, equally spaced apart, for some constant k. The expected range of k is [1,2] depending on the average size of the units (2 being zerglings, and 1 being, say, ultralisks).
+First, assume no units die charging in, and that all units are of the same type. The circle will contract from radius R2 to R1, with relative circumferences 2πR2 and 2πR1. There can be no more than k2πR1 units on the outer circle, equally spaced apart, for some constant k. The expected range of k is [1,2] depending on the average size of the units (2 being zerglings, and 1 being ultralisks).
 
 The spacing therefore can be determined from the extra space:
 
