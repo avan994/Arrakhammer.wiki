@@ -125,6 +125,9 @@ It has been shown, in practice, that combat sim is unstable. I hypothesize that 
 
 With the current schema, it involves learning after performing several tasks that are dependent on each other, which recurrence may be useful for. Specifically:
 
-1. Develop orders 2. Assign units to perform orders 3. Remember and analyze new details 4. Assign more units, or abort mission, if necessary
+1. Develop orders 
+1. Assign units to perform orders 
+1. Remember and analyze new details 
+1. Assign more units, or abort mission, if necessary
 
 Then, it needs to learn from the success/failure of each mission. 
