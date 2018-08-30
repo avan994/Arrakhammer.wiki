@@ -125,7 +125,7 @@ It has been shown, in practice, that combat sim is unstable. I hypothesize that 
 
 With the current schema, it involves learning after performing several tasks that are dependent on each other, which recurrence may be useful for. Specifically:
 
-0. Condense situation/estimates into relevant information (a hidden layer may suffice)
+0. Condense situation estimates into relevant information (hidden layers may suffice)
 1. Develop orders 
 1. Assign units to perform orders 
 1. Remember and analyze new details 
