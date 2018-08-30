@@ -1,7 +1,5 @@
 Here I write my thoughts on tactics. I foresee that a major tactical revolution is required to bring about further progress in Zerg bots. 
 
-It is certainly of interest whether machine learning can be used to solve these problems.
-
 **Thoughts regarding Structuring Tactical Analyzers**
 
 Many things could be termed as a tactical analyzer. In the context of the Steamhammer Zerg family, I imagine tactical analyzers may handle the following cases, and would input and output the following:
@@ -122,3 +120,11 @@ A basic opponent model may take on the prediction of an opponent's current state
 **The Instability of Combat Simulation**
 
 It has been shown, in practice, that combat sim is unstable. I hypothesize that the instability is primarily due to the fog of war. Proper opponent modeling, with regards to the locations and capabilities of enemy units, should reduce the instability substantially. 
+
+**Notes on Potential for Machine Learning**
+
+With the current schema, it involves learning after performing several tasks that are dependent on each other, which recurrence may be useful for. Specifically:
+
+1. Develop orders 2. Assign units to perform orders 3. Remember and analyze new details 4. Assign more units, or abort mission, if necessary
+
+Then, it needs to learn from the success/failure of each mission. 
