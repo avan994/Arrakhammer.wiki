@@ -128,6 +128,6 @@ With the current schema, it involves learning after performing several tasks tha
 1. Develop orders 
 1. Assign units to perform orders 
 1. Remember and analyze new details 
-1. Assign more units, or abort mission, if necessary
+1. Reassign more units, or abort mission, if necessary
 
 Then, it needs to learn from the success/failure of each mission. 
