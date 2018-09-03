@@ -66,15 +66,11 @@ Pros: Good for testing.
 
 Cons: Only one Nydus. 
 
-**Nydus Priority Queue and Network Time**
+**Nydus Network Time**
 
-Only one unit can go through a Nydus at a time, with a minimum delay between units. While in most cases it's unlikely that the Nydus will be flooded, it's possible. In such a case, we want the most important units to go through first, and the zerglings to wait (sorry, zerglings). 
+In a prior update, I had mistaken the Nydus canal to be like the SC2 Nydus network. The Nydus canal, however, has NO minimum delay between units. Any number of adjacent units can go through it at a time, so long as the other side has room for more units to exit. In the case of an SC2-style Nydus network, one might wish to set up a priority queue for what units can exit at a certain location. 
 
-Thus, we could set up a priority queue, if it turns out the Nydus is surrounded by units. Units that are not about to enter the canal may need to move aside for large units like ultralisks and lurkers. One may also opt to prefer healthy ultralisks over damaged ones. 
-
-If the network time is a concern, to calculate the whole network time, we would have to account for the queue size at each node the unit would need to go through, and add about a second for every canal it has to travel through. The good news, however, is that for realistic situations, the time to travel through the network shouldn't matter, as the ground path time dominates the time value for reasonable cases. Travel to even an immediate, adjacent base typically takes 10-30 seconds for the average unit, whereas an 8-node network takes about 8 seconds to travel. 
-
-The queue time, on the other hand, could get ridiculous with large numbers of units, particularly zerglings. However, in the typical case, since traveling long distances tends to devolve into a conga line (partially thanks to unavoidable chokepoints), the units will likely arrive at the Nydus Canal one by one. The queue delay factor is decreased until the units start piling on the canal. If there are alternative paths, and the decision is close, then one may impose a limit on how many units may enter the canal at a time, perhaps about 30 units.
+If the network time is a concern, to calculate the whole network time, we would have to add about a second for every canal it has to travel through. The good news, however, is that for realistic situations, the time to travel through the network shouldn't matter, as the ground path time dominates the time value for reasonable cases. Travel to even an immediate, adjacent base typically takes 10-30 seconds for the average unit, whereas an 8-node network takes at most 8 seconds to travel the shortest path, assuming as we place key nodes right next to each other. 
 
 **Placing Nydus Canals**
 
