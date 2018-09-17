@@ -34,11 +34,11 @@ First, assume no units die charging in, all units are melee units, and that all 
 
 The spacing required for no collisions therefore can be determined from the extra space:
 
-(2π)(R2-R1) / (k2πR1) = (R2-R1)(kR1)
+(2π)(R2-R1) / (k2πR1) = (R2-R1)/(kR1)
 
 Now, since some units will die charging in, and we still want units to stick together to some degree, we want to underestimate this value most of the time. We can check a few possible values to see if variation would have any significance. Let's say R2-R1, the distance units will stay away from the deathball, will usually be 16. So we just want to vary k and R1:
 
-= (16)(kR1)
+= (16)/(kR1)
 
 A reasonably sized deathball may have 6<R1<10, and 1<k<2. kR1 is therefore bounded by 6-20. The result is then bounded by:
 
@@ -58,6 +58,26 @@ Termination conditions would likely be a combination of the following:
 
 1. A sufficient number of enemy units are surrounded, locally. Considered if we have far more units than enemies.
 2. A sufficient number of allies are in attack range, locally. Considered if we have far fewer units than enemies.
+
+**The Benefits of Clumping Units Together, or "Deathballing"**
+
+Here I consider what properties of a "deathball" make it desirable, and undesirable. If we know what makes it desirable, then we can think of ways to maximize the desirable properties.
+
+We assume first that a deathball consists of units which are longer or same-range compared to the enemy. Such a deathball benefits from "decreased surface area" for enemy engagement. 
+
+Now, regardless of the enemy's range, the contact area is roughly proportional to the melee-range contact area. One can imagine drawing additional 2-range, 3-range, 4-range, and so-forth lines, where higher-ranged enemy units can all choose to attack from. Now, if the formation is exactly a line, the surface area is virtually exactly multiplied by the additional range of the enemy unit. If the formation is circular, then the increase in circumference is no greater than a multiple of 2 (as the pattern goes: R2/R1 = (R1+1)/R1 = 2/1, 3/2, 4/3, 5/4...). Thus, we note that as the enemy's range doubles, the potential contact region therefore roughly doubles with it. I claim, therefore, that is it is sufficient to examine the enemy's melee range contact region to draw conclusions. 
+
+Interesting formations to examine can be constructed by the superposition of "lone wolves," "squares," "circles," and "walls." We consider those particular patterns' surface areas. We will define a "unit" as occupying a full tile and melee range as exactly a tile. 
+
+Now, the lone wolf case is simple - 8 units can surround it. This is the worst case. 
+
+For squares and circles, assuming the enemy can fully surround it, we simply divide the perimeter (contact area) by the area (number of units) to get the "average contact area per unit." Circles therefore have 2πr / πr^2 = 2/r=4/d, and squares have 4d/d^2 = 4/d. Interestingly enough, they share approximately the same average contact area at the same diameter. Note, however, that the circle takes fewer units to reach the given diameter (the circle is fully contained inside the square). 
+
+Lastly, "walls." The property of a wall is such that the enemy can only collide with one side of the formation. Being the case, only 1 unit can contact another unit on the front of a wall. Any number of additional allied units can be put behind it, for a wall "t" units thick. The average contact area of a wall is therefore 1/t, where t is the thickness. 
+
+From these numbers we draw some conclusions. How big does a maintained deathball have to be, to be worth it, compared to a conventional wall formation, even at t=1? Well, it has to have a diameter at least 4 units! Compared to a 2-unit thick wall, it'd have to have an 8 unit diameter, and so forth. That seems too demanding in most important scenarios In winning battles, I hypothesize that the player actually takes the deathball and starts forming localized walls to prevent the opponent from getting to the other side. If the enemy breaks the wall and successfully surrounds, the enemy usually wins. 
+
+The deathball, then, can be seen as simply allowing reformation into a wall in any direction, quickly. In practice, we want the bot to figure out how to quickly and efficiently form "thick" walls instead. 
 
 **Mutalisk Circling**
 
