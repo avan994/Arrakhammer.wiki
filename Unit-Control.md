@@ -79,6 +79,8 @@ From these numbers we draw some conclusions. How big does a maintained deathball
 
 The deathball, then, can be seen as simply allowing reformation into a wall in any direction, quickly. In practice, we want the bot to figure out how to quickly and efficiently form "thick" walls instead. 
 
+The other desirable property of a deathball is the opportunity for nearby units to support each other by focus-firing priority targets. This, of course, is actually achieved better in a concave wall formation than in a circle. 
+
 **Mutalisk Circling**
 
 Simple enough with potential fields -- select, say, a point source (average position of threatening enemies), and a point drain (average position of workers). This generates a field that converges on the drain (except for exactly along the line through both points, on the side of the source, which can be exited with a random, small perturbation). Make the mutalisks follow this potential field when they are in doubt about fighting. 
